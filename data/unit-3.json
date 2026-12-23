@@ -1,0 +1,1127 @@
+{
+  "unitId": "unit-3",
+  "unitNumber": 3,
+  "unitTitle": "المتطابقات والمعادلات المثلثية",
+  "grade": "ثالث ثانوي — المنهج السعودي فقط",
+  "generatedAt": "2026-12-23T08:37:45.931Z",
+  "totalQuestions": 68,
+  "testSize": 50,
+  "completedTestsCount": 1,
+  "remainderCount": 18,
+  "excludedGraphDependentNote": "تم استبعاد جميع أسئلة حساب المثلثات الأساسي من منهج ثاني ثانوي (قانون الجيوب وجيوب التمام، مساحة المثلث، طول القوس، الدوال الدائرية والسعة وطول الدورة، والدوال المثلثية العكسية)، والأسئلة المعتمدة على رسوم بيانية غير مرفقة، والأسئلة ذات الخيارات الناقصة أو الخطأ المطبعي في المصدر (مثل س71 وس103 وس106 وس108–111 وس113 وس115 في رياضيات مقسم)، والأسئلة المكررة بين المصادر.",
+  "stats": {
+    "byProvider": {
+      "يلو": 4,
+      "غشام": 37,
+      "الحوت": 1,
+      "ناصر عبد الكريم": 15,
+      "رياضيات مقسم": 11
+    },
+    "byLesson": {
+      "3-1": 41,
+      "3-2": 2,
+      "3-3": 8,
+      "3-4": 6,
+      "3-5": 11
+    }
+  },
+  "tests": [
+    {
+      "testId": "u3-test-1",
+      "title": "اختبار 1 — المتطابقات والمعادلات المثلثية",
+      "questionCount": 50,
+      "questions": [
+        {
+          "id": "u3-q001",
+          "lesson": "3-1",
+          "lessonTitle": "المتطابقات المثلثية",
+          "text": "العبارة $\\frac{\\csc\\theta}{\\tan\\theta} \\times \\sin\\theta$ تكافئ:",
+          "latex": "\\frac{\\csc\\theta}{\\tan\\theta} \\times \\sin\\theta",
+          "options": [
+            "$\\cos\\theta$",
+            "$\\cot^2\\theta$",
+            "$\\sin\\theta$",
+            "$\\cot\\theta$"
+          ],
+          "correctIndex": 3,
+          "source": "تسريبات يلو فـ 1 كاملة 26 - رياضيات — ص 16 (س58)",
+          "provider": "يلو"
+        },
+        {
+          "id": "u3-q002",
+          "lesson": "3-1",
+          "lessonTitle": "المتطابقات المثلثية",
+          "text": "إذا كان $x = \\sin\\theta$ و $y = \\cos\\theta$ و $z = \\tan\\theta$، أوجد $\\sqrt{z^2(x^2 + y^2)}$:",
+          "latex": "\\sqrt{z^2(x^2 + y^2)}",
+          "options": [
+            "$\\sin\\theta$",
+            "$\\cos\\theta$",
+            "$\\tan\\theta$",
+            "$\\csc\\theta$"
+          ],
+          "correctIndex": 2,
+          "source": "تسريبات يلو فـ 1 كاملة 26 - رياضيات — ص 18 (س67)",
+          "provider": "يلو"
+        },
+        {
+          "id": "u3-q003",
+          "lesson": "3-1",
+          "lessonTitle": "المتطابقات المثلثية",
+          "text": "العبارة $\\frac{\\tan\\theta \\cdot \\cos\\theta}{\\csc\\theta}$ تكافئ:",
+          "latex": "\\frac{\\tan\\theta \\cdot \\cos\\theta}{\\csc\\theta}",
+          "options": [
+            "$\\sin^2\\theta$",
+            "$\\cos^2\\theta$",
+            "$\\sin\\theta$",
+            "$\\cos\\theta$"
+          ],
+          "correctIndex": 0,
+          "source": "تسريبات يلو فـ 1 كاملة 26 - رياضيات — ص 22 (س84)",
+          "provider": "يلو"
+        },
+        {
+          "id": "u3-q004",
+          "lesson": "3-1",
+          "lessonTitle": "المتطابقات المثلثية",
+          "text": "كم يساوي $\\sin^2(x) - 1$؟",
+          "latex": "\\sin^2(x) - 1",
+          "options": [
+            "$-\\cos^2(x)$",
+            "$\\cos^2(x)$",
+            "$-\\sin^2(x)$",
+            "$\\sin^2(x)$"
+          ],
+          "correctIndex": 0,
+          "source": "تسريبات يلو فـ 1 كاملة 26 - رياضيات — ص 22 (س85)",
+          "provider": "يلو"
+        },
+        {
+          "id": "u3-q005",
+          "lesson": "3-1",
+          "lessonTitle": "المتطابقات المثلثية",
+          "text": "ما قيمة $\\sin^2\\theta + \\cos^2\\theta$؟",
+          "latex": "\\sin^2\\theta + \\cos^2\\theta",
+          "options": [
+            "$-1$",
+            "$0$",
+            "$1$",
+            "$\\cos(2\\theta)$"
+          ],
+          "correctIndex": 2,
+          "source": "تدريبات أ.غشام الفترة الأولى رياضيات — ص 11 (س93)",
+          "provider": "غشام"
+        },
+        {
+          "id": "u3-q006",
+          "lesson": "3-1",
+          "lessonTitle": "المتطابقات المثلثية",
+          "text": "تبسيط العبارة $\\sin\\theta \\cdot \\cot\\theta$ يساوي:",
+          "latex": "\\sin\\theta \\cdot \\cot\\theta",
+          "options": [
+            "$\\sin\\theta$",
+            "$\\sec\\theta$",
+            "$\\cos\\theta$",
+            "$\\csc\\theta$"
+          ],
+          "correctIndex": 2,
+          "source": "تدريبات أ.غشام الفترة الأولى رياضيات — ص 11 (س94)",
+          "provider": "غشام"
+        },
+        {
+          "id": "u3-q007",
+          "lesson": "3-5",
+          "lessonTitle": "حل المعادلات المثلثية",
+          "text": "إذا كان $\\sec\\theta = -2$ حيث $0^\\circ \\leq \\theta \\leq 180^\\circ$ فإن $\\theta$ تساوي:",
+          "latex": "\\sec\\theta = -2,\\quad 0^\\circ \\leq \\theta \\leq 180^\\circ",
+          "options": [
+            "$60^\\circ$",
+            "$120^\\circ$",
+            "$30^\\circ$",
+            "$150^\\circ$"
+          ],
+          "correctIndex": 1,
+          "source": "تدريبات أ.غشام الفترة الأولى رياضيات — ص 12 (س101)",
+          "provider": "غشام"
+        },
+        {
+          "id": "u3-q008",
+          "lesson": "3-1",
+          "lessonTitle": "المتطابقات المثلثية",
+          "text": "إذا كان $\\sin\\theta = -\\frac{1}{3}$ و $270^\\circ < \\theta < 360^\\circ$ فإن $\\cos\\theta$ تساوي:",
+          "latex": "\\sin\\theta = -\\frac{1}{3},\\quad 270^\\circ < \\theta < 360^\\circ",
+          "options": [
+            "$\\frac{2\\sqrt{2}}{3}$",
+            "$\\frac{8}{9}$",
+            "$\\frac{\\sqrt{2}}{3}$",
+            "$-\\frac{2\\sqrt{2}}{3}$"
+          ],
+          "correctIndex": 0,
+          "source": "تدريبات أ.غشام الفترة الأولى رياضيات — ص 17 (س151)",
+          "provider": "غشام"
+        },
+        {
+          "id": "u3-q009",
+          "lesson": "3-1",
+          "lessonTitle": "المتطابقات المثلثية",
+          "text": "تبسيط العبارة $\\sin^2\\theta \\cdot \\sec\\theta + \\cos\\theta$ هو:",
+          "latex": "\\sin^2\\theta \\cdot \\sec\\theta + \\cos\\theta",
+          "options": [
+            "$\\cos\\theta$",
+            "$\\sin\\theta$",
+            "$\\sec\\theta$",
+            "$\\csc\\theta$"
+          ],
+          "correctIndex": 2,
+          "source": "تدريبات أ.غشام الفترة الأولى رياضيات — ص 20 (س189)",
+          "provider": "غشام"
+        },
+        {
+          "id": "u3-q010",
+          "lesson": "3-1",
+          "lessonTitle": "المتطابقات المثلثية",
+          "text": "ما هي قيمة $(\\cos x - \\sin x)^2$؟",
+          "latex": "(\\cos x - \\sin x)^2",
+          "options": [
+            "$1$",
+            "$-1$",
+            "$1 + 2\\sin x\\cos x$",
+            "$1 - 2\\sin x\\cos x$"
+          ],
+          "correctIndex": 3,
+          "source": "تجميع الحوت - رياضيات (الأولى 2023م) — ص 75",
+          "provider": "الحوت"
+        },
+        {
+          "id": "u3-q011",
+          "lesson": "3-1",
+          "lessonTitle": "المتطابقات المثلثية",
+          "text": "إذا كان $\\sin t = \\frac{\\sqrt{3}}{2}$، فما قيمة $\\sec t$ علماً بأن $\\frac{\\pi}{2} < t < \\pi$؟",
+          "latex": "\\sin t = \\frac{\\sqrt{3}}{2},\\quad \\frac{\\pi}{2} < t < \\pi",
+          "options": [
+            "$-2$",
+            "$2$",
+            "$-\\frac{\\sqrt{3}}{2}$",
+            "$-2\\sqrt{3}$"
+          ],
+          "correctIndex": 0,
+          "source": "تأسيس وتجميع أ.غشام رياضيات 2023 — ص 254 (س1)",
+          "provider": "غشام"
+        },
+        {
+          "id": "u3-q012",
+          "lesson": "3-1",
+          "lessonTitle": "المتطابقات المثلثية",
+          "text": "إذا كان $\\sec\\theta = \\frac{13}{12}$ فإن $\\sin\\theta$ تساوي:",
+          "latex": "\\sec\\theta = \\frac{13}{12}",
+          "options": [
+            "$\\frac{5}{13}$",
+            "$\\frac{13}{5}$",
+            "$\\frac{12}{5}$",
+            "$\\frac{5}{12}$"
+          ],
+          "correctIndex": 0,
+          "source": "تأسيس وتجميع أ.غشام رياضيات 2023 — ص 254 (س2)",
+          "provider": "غشام"
+        },
+        {
+          "id": "u3-q013",
+          "lesson": "3-2",
+          "lessonTitle": "إثبات صحة المتطابقات المثلثية",
+          "text": "أي الزوايا الآتية تعتبر مثالاً مضاداً للعبارة $\\sin\\theta + \\cos\\theta = 1$؟",
+          "latex": "\\sin\\theta + \\cos\\theta = 1",
+          "options": [
+            "$0^\\circ$",
+            "$180^\\circ$",
+            "$90^\\circ$",
+            "$360^\\circ$"
+          ],
+          "correctIndex": 1,
+          "source": "تأسيس وتجميع أ.غشام رياضيات 2023 — ص 254 (س4)",
+          "provider": "غشام"
+        },
+        {
+          "id": "u3-q014",
+          "lesson": "3-1",
+          "lessonTitle": "المتطابقات المثلثية",
+          "text": "ما الدالة الزوجية من الدوال التالية؟",
+          "latex": "f(-x) = f(x)",
+          "options": [
+            "$f(x) = \\cos x$",
+            "$f(x) = \\sin x$",
+            "$f(x) = \\tan x$",
+            "$f(x) = \\csc x$"
+          ],
+          "correctIndex": 0,
+          "source": "تأسيس وتجميع أ.غشام رياضيات 2023 — ص 254 (س7)",
+          "provider": "غشام"
+        },
+        {
+          "id": "u3-q015",
+          "lesson": "3-1",
+          "lessonTitle": "المتطابقات المثلثية",
+          "text": "المقدار $\\frac{\\sin\\theta}{\\tan\\theta}$ يكون سالباً في الربعين:",
+          "latex": "\\frac{\\sin\\theta}{\\tan\\theta}",
+          "options": [
+            "الأول والثاني",
+            "الثاني والثالث",
+            "الثالث والرابع",
+            "الرابع والأول"
+          ],
+          "correctIndex": 1,
+          "source": "تأسيس وتجميع أ.غشام رياضيات 2023 — ص 255 (س14)",
+          "provider": "غشام"
+        },
+        {
+          "id": "u3-q016",
+          "lesson": "3-2",
+          "lessonTitle": "إثبات صحة المتطابقات المثلثية",
+          "text": "ما المثال المضاد للعبارة التالية: $\\sin\\theta - \\cos\\theta = 1$؟",
+          "latex": "\\sin\\theta - \\cos\\theta = 1",
+          "options": [
+            "$0^\\circ$",
+            "$180^\\circ$",
+            "$90^\\circ$",
+            "$-270^\\circ$"
+          ],
+          "correctIndex": 0,
+          "source": "تأسيس وتجميع أ.غشام رياضيات 2023 — ص 255 (س15)",
+          "provider": "غشام"
+        },
+        {
+          "id": "u3-q017",
+          "lesson": "3-1",
+          "lessonTitle": "المتطابقات المثلثية",
+          "text": "ما قيمة $(\\sin\\theta + \\cos\\theta)^2$؟",
+          "latex": "(\\sin\\theta + \\cos\\theta)^2",
+          "options": [
+            "$1 + 2\\sin\\theta\\cos\\theta$",
+            "$\\cos^2\\theta + 3\\cos\\theta\\sin\\theta + \\sin^2\\theta$",
+            "$\\cos^2\\theta - \\sin^2\\theta$",
+            "$\\cos^2\\theta + \\sin^2\\theta$"
+          ],
+          "correctIndex": 0,
+          "source": "تأسيس وتجميع أ.غشام رياضيات 2023 — ص 255 (س21)",
+          "provider": "غشام"
+        },
+        {
+          "id": "u3-q018",
+          "lesson": "3-3",
+          "lessonTitle": "المتطابقات المثلثية لمجموع زاويتين والفرق بينهما",
+          "text": "إذا كانت $\\sin\\theta = 0.21$، فإن $\\sin(\\pi - \\theta)$ تساوي:",
+          "latex": "\\sin(\\pi - \\theta)",
+          "options": [
+            "$-0.21$",
+            "$0$",
+            "$0.21$",
+            "$0.79$"
+          ],
+          "correctIndex": 2,
+          "source": "تأسيس وتجميع أ.غشام رياضيات 2023 — ص 256 (س23)",
+          "provider": "غشام"
+        },
+        {
+          "id": "u3-q019",
+          "lesson": "3-1",
+          "lessonTitle": "المتطابقات المثلثية",
+          "text": "ما تبسيط العبارة $\\frac{\\frac{\\cos\\theta}{\\sin\\theta} \\times \\tan\\theta}{\\cot\\theta}$؟",
+          "latex": "\\frac{\\frac{\\cos\\theta}{\\sin\\theta} \\times \\tan\\theta}{\\cot\\theta}",
+          "options": [
+            "$\\tan\\theta$",
+            "$\\cot\\theta$",
+            "$\\cos\\theta$",
+            "$\\sin\\theta \\times \\cos\\theta$"
+          ],
+          "correctIndex": 0,
+          "source": "تأسيس وتجميع أ.غشام رياضيات 2023 — ص 256 (س24)",
+          "provider": "غشام"
+        },
+        {
+          "id": "u3-q020",
+          "lesson": "3-3",
+          "lessonTitle": "المتطابقات المثلثية لمجموع زاويتين والفرق بينهما",
+          "text": "أوجد ناتج $\\cos(105^\\circ)$:",
+          "latex": "\\cos(105^\\circ)",
+          "options": [
+            "$\\frac{\\sqrt{2} - \\sqrt{6}}{2}$",
+            "$\\frac{\\sqrt{2} - \\sqrt{6}}{4}$",
+            "$\\frac{\\sqrt{2} + \\sqrt{6}}{2}$",
+            "$\\frac{\\sqrt{2} + \\sqrt{6}}{4}$"
+          ],
+          "correctIndex": 1,
+          "source": "تأسيس وتجميع أ.غشام رياضيات 2023 — ص 256 (س25)",
+          "provider": "غشام"
+        },
+        {
+          "id": "u3-q021",
+          "lesson": "3-1",
+          "lessonTitle": "المتطابقات المثلثية",
+          "text": "العبارة $\\cot^2\\theta(\\tan^2\\theta + \\sin^2\\theta)$ تكافئ:",
+          "latex": "\\cot^2\\theta(\\tan^2\\theta + \\sin^2\\theta)",
+          "options": [
+            "$1 + \\cos^2\\theta$",
+            "$\\sin^2\\theta\\cos^2\\theta$",
+            "$\\tan\\theta$",
+            "$\\cot^2\\theta$"
+          ],
+          "correctIndex": 0,
+          "source": "تأسيس وتجميع أ.غشام رياضيات 2023 — ص 256 (س26)",
+          "provider": "غشام"
+        },
+        {
+          "id": "u3-q022",
+          "lesson": "3-3",
+          "lessonTitle": "المتطابقات المثلثية لمجموع زاويتين والفرق بينهما",
+          "text": "القيمة الدقيقة لـ $\\sin 15^\\circ$ تساوي:",
+          "latex": "\\sin 15^\\circ",
+          "options": [
+            "$\\frac{\\sqrt{6} - \\sqrt{2}}{4}$",
+            "$\\frac{\\sqrt{6} + \\sqrt{2}}{4}$",
+            "$\\frac{\\sqrt{6} - \\sqrt{2}}{2}$",
+            "$\\frac{\\sqrt{6} + \\sqrt{2}}{8}$"
+          ],
+          "correctIndex": 0,
+          "source": "تأسيس وتجميع أ.غشام رياضيات 2023 — ص 256 (س27)",
+          "provider": "غشام"
+        },
+        {
+          "id": "u3-q023",
+          "lesson": "3-3",
+          "lessonTitle": "المتطابقات المثلثية لمجموع زاويتين والفرق بينهما",
+          "text": "القيمة الدقيقة لـ $\\cos 75^\\circ$ تساوي:",
+          "latex": "\\cos 75^\\circ",
+          "options": [
+            "$\\frac{\\sqrt{6} - \\sqrt{2}}{4}$",
+            "$\\frac{\\sqrt{6} + \\sqrt{2}}{4}$",
+            "$\\frac{\\sqrt{6} - \\sqrt{2}}{2}$",
+            "$\\frac{\\sqrt{6} + \\sqrt{2}}{8}$"
+          ],
+          "correctIndex": 0,
+          "source": "تأسيس وتجميع أ.غشام رياضيات 2023 — ص 256 (س28)",
+          "provider": "غشام"
+        },
+        {
+          "id": "u3-q024",
+          "lesson": "3-1",
+          "lessonTitle": "المتطابقات المثلثية",
+          "text": "ما مقدار $\\cot^2\\theta\\sin^2\\theta$؟",
+          "latex": "\\cot^2\\theta\\sin^2\\theta",
+          "options": [
+            "$\\cos^2\\theta$",
+            "$\\frac{\\sin^4\\theta}{\\cos^2\\theta}$",
+            "$\\sin^2\\theta$",
+            "$\\tan^2\\theta$"
+          ],
+          "correctIndex": 0,
+          "source": "تأسيس وتجميع أ.غشام رياضيات 2023 — ص 256 (س29)",
+          "provider": "غشام"
+        },
+        {
+          "id": "u3-q025",
+          "lesson": "3-1",
+          "lessonTitle": "المتطابقات المثلثية",
+          "text": "أوجد قيمة $\\sec^2\\theta - \\tan^2\\theta$:",
+          "latex": "\\sec^2\\theta - \\tan^2\\theta",
+          "options": [
+            "$0$",
+            "$0.5$",
+            "$\\frac{\\sqrt{2}}{2}$",
+            "$1$"
+          ],
+          "correctIndex": 3,
+          "source": "تأسيس وتجميع أ.غشام رياضيات 2023 — ص 256 (س30)",
+          "provider": "غشام"
+        },
+        {
+          "id": "u3-q026",
+          "lesson": "3-1",
+          "lessonTitle": "المتطابقات المثلثية",
+          "text": "العبارة $(1 - \\cot\\theta)\\sin\\theta$ تكافئ:",
+          "latex": "(1 - \\cot\\theta)\\sin\\theta",
+          "options": [
+            "$\\sin\\theta - \\cos\\theta$",
+            "$\\cos^2\\theta$",
+            "$\\cos\\theta\\sin\\theta$",
+            "$\\sec\\theta$"
+          ],
+          "correctIndex": 0,
+          "source": "تأسيس وتجميع أ.غشام رياضيات 2023 — ص 256 (س31)",
+          "provider": "غشام"
+        },
+        {
+          "id": "u3-q027",
+          "lesson": "3-1",
+          "lessonTitle": "المتطابقات المثلثية",
+          "text": "العبارة $\\frac{\\cos(-\\theta)\\tan\\theta}{\\sec(-\\theta)}$ تكافئ:",
+          "latex": "\\frac{\\cos(-\\theta)\\tan\\theta}{\\sec(-\\theta)}",
+          "options": [
+            "$\\sin^2\\theta$",
+            "$\\cos^2\\theta$",
+            "$\\cos\\theta\\sin\\theta$",
+            "$\\csc\\theta$"
+          ],
+          "correctIndex": 2,
+          "source": "تأسيس وتجميع أ.غشام رياضيات 2023 — ص 257 (س34)",
+          "provider": "غشام"
+        },
+        {
+          "id": "u3-q028",
+          "lesson": "3-1",
+          "lessonTitle": "المتطابقات المثلثية",
+          "text": "إذا كانت $\\cos\\theta = \\frac{1}{2}$ و $270^\\circ < \\theta < 360^\\circ$، أوجد $\\sin\\theta$:",
+          "latex": "\\cos\\theta = \\frac{1}{2},\\quad 270^\\circ < \\theta < 360^\\circ",
+          "options": [
+            "$-\\frac{\\sqrt{3}}{2}$",
+            "$\\frac{\\sqrt{3}}{2}$",
+            "$-\\frac{\\sqrt{2}}{2}$",
+            "$\\frac{1}{2}$"
+          ],
+          "correctIndex": 0,
+          "source": "تأسيس وتجميع أ.غشام رياضيات 2023 — ص 257 (س35)",
+          "provider": "غشام"
+        },
+        {
+          "id": "u3-q029",
+          "lesson": "3-5",
+          "lessonTitle": "حل المعادلات المثلثية",
+          "text": "حل المعادلة $\\cos\\theta = \\frac{\\sqrt{3}}{2}$ حيث $0^\\circ \\leq \\theta \\leq 360^\\circ$ هو:",
+          "latex": "\\cos\\theta = \\frac{\\sqrt{3}}{2},\\quad 0^\\circ \\leq \\theta \\leq 360^\\circ",
+          "options": [
+            "$30^\\circ, 120^\\circ$",
+            "$30^\\circ, 150^\\circ$",
+            "$30^\\circ, 300^\\circ$",
+            "$30^\\circ, 330^\\circ$"
+          ],
+          "correctIndex": 3,
+          "source": "تأسيس وتجميع أ.غشام رياضيات 2023 — ص 257 (س36)",
+          "provider": "غشام"
+        },
+        {
+          "id": "u3-q030",
+          "lesson": "3-1",
+          "lessonTitle": "المتطابقات المثلثية",
+          "text": "إذا كانت $\\sin\\theta = -\\frac{1}{2}$ و $180^\\circ \\leq \\theta \\leq 270^\\circ$، أوجد $\\sec\\theta$:",
+          "latex": "\\sin\\theta = -\\frac{1}{2},\\quad 180^\\circ \\leq \\theta \\leq 270^\\circ",
+          "options": [
+            "$\\frac{-2\\sqrt{3}}{3}$",
+            "$\\frac{2\\sqrt{3}}{3}$",
+            "$\\frac{\\sqrt{3}}{2}$",
+            "$\\sqrt{3}$"
+          ],
+          "correctIndex": 0,
+          "source": "تأسيس وتجميع أ.غشام رياضيات 2023 — ص 257 (س37)",
+          "provider": "غشام"
+        },
+        {
+          "id": "u3-q031",
+          "lesson": "3-1",
+          "lessonTitle": "المتطابقات المثلثية",
+          "text": "إذا كانت $\\sec\\theta = -\\frac{13}{12}$ حيث $\\theta \\in \\left(\\pi, \\frac{3\\pi}{2}\\right)$ فإن $\\cot\\theta$ تساوي:",
+          "latex": "\\sec\\theta = -\\frac{13}{12},\\quad \\theta \\in \\left(\\pi, \\frac{3\\pi}{2}\\right)",
+          "options": [
+            "$\\frac{5}{12}$",
+            "$\\frac{12}{5}$",
+            "$\\frac{12}{13}$",
+            "$\\frac{5}{13}$"
+          ],
+          "correctIndex": 1,
+          "source": "تأسيس وتجميع أ.غشام رياضيات 2023 — ص 258 (س42)",
+          "provider": "غشام"
+        },
+        {
+          "id": "u3-q032",
+          "lesson": "3-3",
+          "lessonTitle": "المتطابقات المثلثية لمجموع زاويتين والفرق بينهما",
+          "text": "أوجد قيمة $\\sin(60^\\circ + \\theta)\\cos\\theta - \\cos(60^\\circ + \\theta)\\sin\\theta$:",
+          "latex": "\\sin(60^\\circ + \\theta)\\cos\\theta - \\cos(60^\\circ + \\theta)\\sin\\theta",
+          "options": [
+            "$\\frac{2}{\\sqrt{3}}$",
+            "$\\frac{1}{2}$",
+            "$\\sqrt{3}$",
+            "$\\frac{\\sqrt{3}}{2}$"
+          ],
+          "correctIndex": 3,
+          "source": "تأسيس وتجميع أ.غشام رياضيات 2023 — ص 258 (س46)",
+          "provider": "غشام"
+        },
+        {
+          "id": "u3-q033",
+          "lesson": "3-5",
+          "lessonTitle": "حل المعادلات المثلثية",
+          "text": "إذا كانت $2\\sin^2(x) + \\sin(x) = 1$، أوجد الزاوية $x$:",
+          "latex": "2\\sin^2(x) + \\sin(x) = 1",
+          "options": [
+            "$15^\\circ$",
+            "$30^\\circ$",
+            "$60^\\circ$",
+            "$45^\\circ$"
+          ],
+          "correctIndex": 1,
+          "source": "تأسيس وتجميع أ.غشام رياضيات 2023 — ص 258 (س47)",
+          "provider": "غشام"
+        },
+        {
+          "id": "u3-q034",
+          "lesson": "3-5",
+          "lessonTitle": "حل المعادلات المثلثية",
+          "text": "إذا كان $\\cos\\theta + 1 = 0$ حيث $0 \\leq \\theta \\leq 2\\pi$ فما قيمة $\\theta$؟",
+          "latex": "\\cos\\theta + 1 = 0,\\quad 0 \\leq \\theta \\leq 2\\pi",
+          "options": [
+            "$0^\\circ$",
+            "$90^\\circ$",
+            "$180^\\circ$",
+            "$270^\\circ$"
+          ],
+          "correctIndex": 2,
+          "source": "تأسيس وتجميع أ.غشام رياضيات 2023 — ص 258 (س48)",
+          "provider": "غشام"
+        },
+        {
+          "id": "u3-q035",
+          "lesson": "3-4",
+          "lessonTitle": "المتطابقات المثلثية لضعف الزاوية ونصفها",
+          "text": "إذا كانت $\\sin\\theta = \\frac{12}{13}$ فما قيمة $\\sin 2\\theta$؟",
+          "latex": "\\sin\\theta = \\frac{12}{13},\\quad \\sin 2\\theta = ?",
+          "options": [
+            "$\\frac{24}{13}$",
+            "$\\frac{12}{13}$",
+            "$\\frac{120}{169}$",
+            "$\\frac{13}{12}$"
+          ],
+          "correctIndex": 2,
+          "source": "تأسيس وتجميع أ.غشام رياضيات 2023 — ص 259 (س49)",
+          "provider": "غشام"
+        },
+        {
+          "id": "u3-q036",
+          "lesson": "3-5",
+          "lessonTitle": "حل المعادلات المثلثية",
+          "text": "حل المعادلة $\\tan\\theta - \\sec\\theta = 0$ هو:",
+          "latex": "\\tan\\theta - \\sec\\theta = 0",
+          "options": [
+            "لا يوجد حل ($\\text{DNE}$)",
+            "$\\frac{\\pi}{3}$",
+            "$\\frac{\\pi}{6}$",
+            "$\\frac{\\pi}{4}$"
+          ],
+          "correctIndex": 0,
+          "source": "تأسيس وتجميع أ.غشام رياضيات 2023 — ص 259 (س50)",
+          "provider": "غشام"
+        },
+        {
+          "id": "u3-q037",
+          "lesson": "3-4",
+          "lessonTitle": "المتطابقات المثلثية لضعف الزاوية ونصفها",
+          "text": "إذا كان $\\tan\\theta = \\frac{1}{2}$ فكم قيمة $\\tan 2\\theta$؟",
+          "latex": "\\tan\\theta = \\frac{1}{2},\\quad \\tan 2\\theta = ?",
+          "options": [
+            "$1$",
+            "$\\frac{3}{4}$",
+            "$\\frac{4}{3}$",
+            "$\\frac{1}{4}$"
+          ],
+          "correctIndex": 2,
+          "source": "تأسيس وتجميع أ.غشام رياضيات 2023 — ص 259 (س52)",
+          "provider": "غشام"
+        },
+        {
+          "id": "u3-q038",
+          "lesson": "3-3",
+          "lessonTitle": "المتطابقات المثلثية لمجموع زاويتين والفرق بينهما",
+          "text": "ما قيمة $\\cos 105^\\circ\\cos 45^\\circ + \\sin 105^\\circ\\sin 45^\\circ$؟",
+          "latex": "\\cos 105^\\circ\\cos 45^\\circ + \\sin 105^\\circ\\sin 45^\\circ",
+          "options": [
+            "$\\cos 30^\\circ$",
+            "$\\cos 60^\\circ$",
+            "$\\cos 120^\\circ$",
+            "$\\cos 150^\\circ$"
+          ],
+          "correctIndex": 1,
+          "source": "تأسيس وتجميع أ.غشام رياضيات 2023 — ص 259 (س53)",
+          "provider": "غشام"
+        },
+        {
+          "id": "u3-q039",
+          "lesson": "3-1",
+          "lessonTitle": "المتطابقات المثلثية",
+          "text": "إذا كان $\\sin\\theta = \\frac{-2}{3}$ و $180^\\circ < \\theta < 270^\\circ$ فإن $\\cos\\theta$ هي:",
+          "latex": "\\sin\\theta = \\frac{-2}{3},\\quad 180^\\circ < \\theta < 270^\\circ",
+          "options": [
+            "$\\frac{-\\sqrt{5}}{3}$",
+            "$\\frac{-1}{3}$",
+            "$\\frac{1}{3}$",
+            "$\\frac{\\sqrt{5}}{3}$"
+          ],
+          "correctIndex": 0,
+          "source": "تأسيس وتجميع أ.غشام رياضيات 2023 — ص 259 (س54)",
+          "provider": "غشام"
+        },
+        {
+          "id": "u3-q040",
+          "lesson": "3-1",
+          "lessonTitle": "المتطابقات المثلثية",
+          "text": "العبارة $\\sin^2 x(1 - \\cos^2 x)$ تكافئ:",
+          "latex": "\\sin^2 x(1 - \\cos^2 x)",
+          "options": [
+            "$\\sin^4 x$",
+            "$\\sin^2 x^2$",
+            "$\\sin^4 x^2$",
+            "$2\\sin^2 x$"
+          ],
+          "correctIndex": 0,
+          "source": "تأسيس وتجميع أ.غشام رياضيات 2023 — ص 259 (س55)",
+          "provider": "غشام"
+        },
+        {
+          "id": "u3-q041",
+          "lesson": "3-3",
+          "lessonTitle": "المتطابقات المثلثية لمجموع زاويتين والفرق بينهما",
+          "text": "ما القيمة الدقيقة لـ $\\cos(30^\\circ - \\theta)\\cos\\theta - \\sin(30^\\circ - \\theta)\\sin\\theta$؟",
+          "latex": "\\cos(30^\\circ - \\theta)\\cos\\theta - \\sin(30^\\circ - \\theta)\\sin\\theta",
+          "options": [
+            "$\\frac{1}{2}$",
+            "$\\frac{\\sqrt{3}}{2}$",
+            "$-\\frac{1}{2}$",
+            "$-\\frac{\\sqrt{3}}{2}$"
+          ],
+          "correctIndex": 1,
+          "source": "تأسيس وتجميع أ.غشام رياضيات 2023 — ص 260 (س61)",
+          "provider": "غشام"
+        },
+        {
+          "id": "u3-q042",
+          "lesson": "3-1",
+          "lessonTitle": "المتطابقات المثلثية",
+          "text": "ما قيمة $[\\sin(\\cot 75^\\circ)]^2 + [\\cos(\\cot 75^\\circ)]^2$؟",
+          "latex": "[\\sin(\\cot 75^\\circ)]^2 + [\\cos(\\cot 75^\\circ)]^2",
+          "options": [
+            "$1$",
+            "$60$",
+            "$45$",
+            "$90$"
+          ],
+          "correctIndex": 0,
+          "source": "تأسيس وتجميع أ.غشام رياضيات 2023 — ص 260 (س62)",
+          "provider": "غشام"
+        },
+        {
+          "id": "u3-q043",
+          "lesson": "3-1",
+          "lessonTitle": "المتطابقات المثلثية",
+          "text": "العبارة $(1 - \\sin^2\\theta)\\cos^2\\theta$ تكافئ:",
+          "latex": "(1 - \\sin^2\\theta)\\cos^2\\theta",
+          "options": [
+            "$\\sin^4\\theta$",
+            "$\\cos^4\\theta$",
+            "$\\tan^2\\theta$",
+            "$\\cot^2\\theta$"
+          ],
+          "correctIndex": 1,
+          "source": "كتاب ناصر عبد الكريم 2021 علمي — ص 135 (س40)",
+          "provider": "ناصر عبد الكريم"
+        },
+        {
+          "id": "u3-q044",
+          "lesson": "3-1",
+          "lessonTitle": "المتطابقات المثلثية",
+          "text": "العبارة $\\csc^2\\theta - \\cot^2\\theta$ تكافئ:",
+          "latex": "\\csc^2\\theta - \\cot^2\\theta",
+          "options": [
+            "$\\cos^2\\theta + \\sin^2\\theta$",
+            "$1 - \\sin^2\\theta$",
+            "$1 - \\cos^2\\theta$",
+            "$\\sin^2\\theta - \\cos^2\\theta$"
+          ],
+          "correctIndex": 0,
+          "source": "كتاب ناصر عبد الكريم 2021 علمي — ص 135 (س41)",
+          "provider": "ناصر عبد الكريم"
+        },
+        {
+          "id": "u3-q045",
+          "lesson": "3-1",
+          "lessonTitle": "المتطابقات المثلثية",
+          "text": "العبارة $\\cot^2\\theta(\\tan^2\\theta - \\sin^2\\theta)$ تكافئ:",
+          "latex": "\\cot^2\\theta(\\tan^2\\theta - \\sin^2\\theta)",
+          "options": [
+            "$\\sin^2\\theta$",
+            "$\\cos^2\\theta$",
+            "$\\cos\\theta$",
+            "$-\\sin^2\\theta$"
+          ],
+          "correctIndex": 0,
+          "source": "كتاب ناصر عبد الكريم 2021 علمي — ص 136 (س44)",
+          "provider": "ناصر عبد الكريم"
+        },
+        {
+          "id": "u3-q046",
+          "lesson": "3-1",
+          "lessonTitle": "المتطابقات المثلثية",
+          "text": "العبارة $(1 - \\cot^2\\theta)\\sin^2\\theta$ تكافئ:",
+          "latex": "(1 - \\cot^2\\theta)\\sin^2\\theta",
+          "options": [
+            "$\\sin^2\\theta - \\cos^2\\theta$",
+            "$\\sin^2\\theta\\cos^2\\theta$",
+            "$\\tan^2\\theta$",
+            "$\\sec\\theta$"
+          ],
+          "correctIndex": 0,
+          "source": "كتاب ناصر عبد الكريم 2021 علمي — ص 136 (س45)",
+          "provider": "ناصر عبد الكريم"
+        },
+        {
+          "id": "u3-q047",
+          "lesson": "3-1",
+          "lessonTitle": "المتطابقات المثلثية",
+          "text": "قيمة المحددة $\\begin{vmatrix} \\sin x & \\cos x \\\\ -\\cos x & \\sin x \\end{vmatrix}$ تساوي:",
+          "latex": "\\begin{vmatrix} \\sin x & \\cos x \\\\ -\\cos x & \\sin x \\end{vmatrix}",
+          "options": [
+            "$0$",
+            "$1$",
+            "$\\cos 2x$",
+            "$2\\sin^2 x$"
+          ],
+          "correctIndex": 1,
+          "source": "كتاب ناصر عبد الكريم 2021 علمي — ص 136 (س46)",
+          "provider": "ناصر عبد الكريم"
+        },
+        {
+          "id": "u3-q048",
+          "lesson": "3-1",
+          "lessonTitle": "المتطابقات المثلثية",
+          "text": "العبارة $\\tan\\theta\\sin\\left(\\frac{\\pi}{2} - \\theta\\right)$ تكافئ:",
+          "latex": "\\tan\\theta\\sin\\left(\\frac{\\pi}{2} - \\theta\\right)",
+          "options": [
+            "$\\sin\\theta$",
+            "$\\tan\\theta$",
+            "$\\cos\\theta$",
+            "$\\cot\\theta$"
+          ],
+          "correctIndex": 0,
+          "source": "كتاب ناصر عبد الكريم 2021 علمي — ص 136 (س47)",
+          "provider": "ناصر عبد الكريم"
+        },
+        {
+          "id": "u3-q049",
+          "lesson": "3-4",
+          "lessonTitle": "المتطابقات المثلثية لضعف الزاوية ونصفها",
+          "text": "العبارة $\\cos^4\\theta - \\sin^4\\theta$ تكافئ:",
+          "latex": "\\cos^4\\theta - \\sin^4\\theta",
+          "options": [
+            "$\\cos 4\\theta$",
+            "$\\sin 4\\theta$",
+            "$\\cos 2\\theta$",
+            "$\\sin 2\\theta$"
+          ],
+          "correctIndex": 2,
+          "source": "كتاب ناصر عبد الكريم 2021 علمي — ص 136 (س50)",
+          "provider": "ناصر عبد الكريم"
+        },
+        {
+          "id": "u3-q050",
+          "lesson": "3-4",
+          "lessonTitle": "المتطابقات المثلثية لضعف الزاوية ونصفها",
+          "text": "إذا علمت أن $\\tan\\theta = 0$ و $0^\\circ \\leq \\theta \\leq 90^\\circ$، فإن القيمة الدقيقة لـ $\\tan 2\\theta$ تساوي:",
+          "latex": "\\tan\\theta = 0,\\quad 0^\\circ \\leq \\theta \\leq 90^\\circ",
+          "options": [
+            "$0$",
+            "$1$",
+            "$\\frac{\\sqrt{2}}{2}$",
+            "$2$"
+          ],
+          "correctIndex": 0,
+          "source": "كتاب ناصر عبد الكريم 2021 علمي — ص 136 (س51)",
+          "provider": "ناصر عبد الكريم"
+        }
+      ]
+    }
+  ],
+  "remainderQuestions": [
+    {
+      "id": "u3-q051",
+      "lesson": "3-4",
+      "lessonTitle": "المتطابقات المثلثية لضعف الزاوية ونصفها",
+      "text": "إذا علمنا أن $\\cos\\theta = \\frac{1}{2}$ و $0^\\circ < \\theta < 90^\\circ$، فإن قيمة $\\cos\\frac{\\theta}{2}$ تساوي:",
+      "latex": "\\cos\\theta = \\frac{1}{2},\\quad 0^\\circ < \\theta < 90^\\circ",
+      "options": [
+        "$\\frac{\\sqrt{3}}{2}$",
+        "$\\frac{\\sqrt{2}}{2}$",
+        "$\\frac{\\sqrt{3}}{4}$",
+        "$\\frac{3}{4}$"
+      ],
+      "correctIndex": 0,
+      "source": "كتاب ناصر عبد الكريم 2021 علمي — ص 137 (س52)",
+      "provider": "ناصر عبد الكريم"
+    },
+    {
+      "id": "u3-q052",
+      "lesson": "3-5",
+      "lessonTitle": "حل المعادلات المثلثية",
+      "text": "حل المعادلة $\\sin\\theta = \\frac{1}{2}$ حيث $0^\\circ \\leq \\theta \\leq 360^\\circ$ هو:",
+      "latex": "\\sin\\theta = \\frac{1}{2},\\quad 0^\\circ \\leq \\theta \\leq 360^\\circ",
+      "options": [
+        "$60^\\circ$",
+        "$45^\\circ$ أو $120^\\circ$",
+        "$60^\\circ$ أو $120^\\circ$",
+        "$30^\\circ$ أو $150^\\circ$"
+      ],
+      "correctIndex": 3,
+      "source": "كتاب ناصر عبد الكريم 2021 علمي — ص 137 (س56)",
+      "provider": "ناصر عبد الكريم"
+    },
+    {
+      "id": "u3-q053",
+      "lesson": "3-5",
+      "lessonTitle": "حل المعادلات المثلثية",
+      "text": "حل المعادلة $\\cos\\theta = -\\frac{\\sqrt{3}}{2}$ حيث $0^\\circ \\leq \\theta \\leq 360^\\circ$ هو:",
+      "latex": "\\cos\\theta = -\\frac{\\sqrt{3}}{2},\\quad 0^\\circ \\leq \\theta \\leq 360^\\circ",
+      "options": [
+        "$30^\\circ$",
+        "$30^\\circ$ أو $210^\\circ$",
+        "$150^\\circ$ أو $210^\\circ$",
+        "لا يوجد لها حل"
+      ],
+      "correctIndex": 2,
+      "source": "كتاب ناصر عبد الكريم 2021 علمي — ص 137 (س57)",
+      "provider": "ناصر عبد الكريم"
+    },
+    {
+      "id": "u3-q054",
+      "lesson": "3-5",
+      "lessonTitle": "حل المعادلات المثلثية",
+      "text": "حل المعادلة $3\\cos^2\\theta - 4\\cos\\theta = 0$ حيث $0^\\circ < \\theta \\leq 180^\\circ$ هو:",
+      "latex": "3\\cos^2\\theta - 4\\cos\\theta = 0,\\quad 0^\\circ < \\theta \\leq 180^\\circ",
+      "options": [
+        "$30^\\circ$",
+        "$90^\\circ$",
+        "$30^\\circ$ أو $330^\\circ$",
+        "لا يوجد لها حل"
+      ],
+      "correctIndex": 1,
+      "source": "كتاب ناصر عبد الكريم 2021 علمي — ص 137 (س58)",
+      "provider": "ناصر عبد الكريم"
+    },
+    {
+      "id": "u3-q055",
+      "lesson": "3-5",
+      "lessonTitle": "حل المعادلات المثلثية",
+      "text": "أي التالي ليس حلاً للمعادلة $\\sin\\theta + \\cos\\theta\\tan^2\\theta = 0$؟",
+      "latex": "\\sin\\theta + \\cos\\theta\\tan^2\\theta = 0",
+      "options": [
+        "$\\frac{5\\pi}{2}$",
+        "$\\frac{7\\pi}{4}$",
+        "$2\\pi$",
+        "$\\frac{3\\pi}{4}$"
+      ],
+      "correctIndex": 0,
+      "source": "كتاب ناصر عبد الكريم 2021 علمي — ص 137 (س59)",
+      "provider": "ناصر عبد الكريم"
+    },
+    {
+      "id": "u3-q056",
+      "lesson": "3-1",
+      "lessonTitle": "المتطابقات المثلثية",
+      "text": "إذا كانت $\\cos\\theta = -\\frac{1}{2}$ و $90^\\circ < \\theta < 180^\\circ$ فأوجد $\\sin\\theta$:",
+      "latex": "\\cos\\theta = -\\frac{1}{2},\\quad 90^\\circ < \\theta < 180^\\circ",
+      "options": [
+        "$\\frac{1}{2}$",
+        "$\\frac{\\sqrt{3}}{2}$",
+        "$-\\frac{\\sqrt{3}}{2}$",
+        "$-\\frac{1}{2}$"
+      ],
+      "correctIndex": 1,
+      "source": "ملحق كتاب ناصر — ص 19 (س14)",
+      "provider": "ناصر عبد الكريم"
+    },
+    {
+      "id": "u3-q057",
+      "lesson": "3-1",
+      "lessonTitle": "المتطابقات المثلثية",
+      "text": "المتطابقة $\\sec\\theta\\csc\\theta(1 - \\sin^2\\theta)$ تكافئ المتطابقة:",
+      "latex": "\\sec\\theta\\csc\\theta(1 - \\sin^2\\theta)",
+      "options": [
+        "$\\tan\\theta$",
+        "$\\cot\\theta$",
+        "$\\cos\\theta$",
+        "$\\sin\\theta$"
+      ],
+      "correctIndex": 1,
+      "source": "ملحق كتاب ناصر — ص 19 (س16)",
+      "provider": "ناصر عبد الكريم"
+    },
+    {
+      "id": "u3-q058",
+      "lesson": "3-1",
+      "lessonTitle": "المتطابقات المثلثية",
+      "text": "العبارة $\\frac{\\cos\\theta}{\\tan\\theta \\times \\csc\\theta}$ تكافئ:",
+      "latex": "\\frac{\\cos\\theta}{\\tan\\theta \\times \\csc\\theta}",
+      "options": [
+        "$\\cos\\theta$",
+        "$\\sin\\theta$",
+        "$\\cos^2\\theta$",
+        "$\\sin^2\\theta$"
+      ],
+      "correctIndex": 2,
+      "source": "رياضيات - مقسم — ص 79 (س26)",
+      "provider": "رياضيات مقسم"
+    },
+    {
+      "id": "u3-q059",
+      "lesson": "3-3",
+      "lessonTitle": "المتطابقات المثلثية لمجموع زاويتين والفرق بينهما",
+      "text": "ما قيمة $\\cos 105^\\circ\\cos 45^\\circ - \\sin 105^\\circ\\sin 45^\\circ$؟",
+      "latex": "\\cos 105^\\circ\\cos 45^\\circ - \\sin 105^\\circ\\sin 45^\\circ",
+      "options": [
+        "$\\cos 30^\\circ$",
+        "$\\cos 60^\\circ$",
+        "$\\cos 120^\\circ$",
+        "$\\cos 150^\\circ$"
+      ],
+      "correctIndex": 3,
+      "source": "رياضيات - مقسم — ص 81 (س41)",
+      "provider": "رياضيات مقسم"
+    },
+    {
+      "id": "u3-q060",
+      "lesson": "3-4",
+      "lessonTitle": "المتطابقات المثلثية لضعف الزاوية ونصفها",
+      "text": "إذا كان $\\cos\\theta = \\frac{\\sqrt{2}}{2}$ و $0^\\circ < \\theta < 90^\\circ$، فما قيمة $\\cos\\frac{\\theta}{2}$؟",
+      "latex": "\\cos\\theta = \\frac{\\sqrt{2}}{2},\\quad 0^\\circ < \\theta < 90^\\circ",
+      "options": [
+        "$\\frac{\\sqrt{2}}{2}$",
+        "$\\frac{\\sqrt{2 + \\sqrt{2}}}{2}$",
+        "$\\frac{1}{4}$",
+        "$\\frac{3}{4}$"
+      ],
+      "correctIndex": 1,
+      "source": "رياضيات - مقسم — ص 81 (س45)",
+      "provider": "رياضيات مقسم"
+    },
+    {
+      "id": "u3-q061",
+      "lesson": "3-5",
+      "lessonTitle": "حل المعادلات المثلثية",
+      "text": "إذا كانت $\\tan\\theta - 1 = 0$ و $0^\\circ < \\theta < 90^\\circ$، فما قيمة $\\theta$؟",
+      "latex": "\\tan\\theta - 1 = 0,\\quad 0^\\circ < \\theta < 90^\\circ",
+      "options": [
+        "$30^\\circ$",
+        "$45^\\circ$",
+        "$60^\\circ$",
+        "$90^\\circ$"
+      ],
+      "correctIndex": 1,
+      "source": "رياضيات - مقسم — ص 82 (س49)",
+      "provider": "رياضيات مقسم"
+    },
+    {
+      "id": "u3-q062",
+      "lesson": "3-5",
+      "lessonTitle": "حل المعادلات المثلثية",
+      "text": "إذا كان $\\cos\\theta = \\frac{1}{2}$ و $0^\\circ \\leq \\theta \\leq 180^\\circ$ فكم يكون قياس $\\theta$؟",
+      "latex": "\\cos\\theta = \\frac{1}{2},\\quad 0^\\circ \\leq \\theta \\leq 180^\\circ",
+      "options": [
+        "$30^\\circ$",
+        "$60^\\circ$",
+        "$90^\\circ$",
+        "$180^\\circ$"
+      ],
+      "correctIndex": 1,
+      "source": "رياضيات - مقسم — ص 84 (س80)",
+      "provider": "رياضيات مقسم"
+    },
+    {
+      "id": "u3-q063",
+      "lesson": "3-1",
+      "lessonTitle": "المتطابقات المثلثية",
+      "text": "إذا كانت قيمة $\\tan\\theta = \\frac{3}{4}$ فما قيمة $\\sin\\theta$ في الربع الأول؟",
+      "latex": "\\tan\\theta = \\frac{3}{4}",
+      "options": [
+        "$\\frac{3}{5}$",
+        "$\\frac{5}{3}$",
+        "$\\frac{3}{4}$",
+        "$\\frac{4}{3}$"
+      ],
+      "correctIndex": 0,
+      "source": "رياضيات - مقسم — ص 85 (س97)",
+      "provider": "رياضيات مقسم"
+    },
+    {
+      "id": "u3-q064",
+      "lesson": "3-1",
+      "lessonTitle": "المتطابقات المثلثية",
+      "text": "إذا كانت قيمة $\\tan\\theta = \\frac{12}{8}$ فما قيمة $\\sin\\theta$ في الربع الأول؟",
+      "latex": "\\tan\\theta = \\frac{12}{8}",
+      "options": [
+        "$\\frac{12}{15}$",
+        "$\\frac{3\\sqrt{13}}{13}$",
+        "$\\frac{1}{\\sqrt{13}}$",
+        "$\\frac{15}{12}$"
+      ],
+      "correctIndex": 1,
+      "source": "رياضيات - مقسم — ص 85 (س99)",
+      "provider": "رياضيات مقسم"
+    },
+    {
+      "id": "u3-q065",
+      "lesson": "3-1",
+      "lessonTitle": "المتطابقات المثلثية",
+      "text": "إذا كان $\\csc\\theta = 2$، فإن $\\tan\\theta$ تساوي:",
+      "latex": "\\csc\\theta = 2",
+      "options": [
+        "$\\frac{\\sqrt{3}}{3}$",
+        "$\\sqrt{5}$",
+        "$2$",
+        "$\\frac{1}{2}$"
+      ],
+      "correctIndex": 0,
+      "source": "رياضيات - مقسم — ص 85 (س101)",
+      "provider": "رياضيات مقسم"
+    },
+    {
+      "id": "u3-q066",
+      "lesson": "3-1",
+      "lessonTitle": "المتطابقات المثلثية",
+      "text": "ما القيمة الدقيقة للعبارة $\\tan(45^\\circ)(1 - \\tan\\theta) + \\tan(45^\\circ)(1 + \\tan\\theta)$؟",
+      "latex": "\\tan(45^\\circ)(1 - \\tan\\theta) + \\tan(45^\\circ)(1 + \\tan\\theta)",
+      "options": [
+        "$-2$",
+        "$-1$",
+        "$1$",
+        "$2$"
+      ],
+      "correctIndex": 3,
+      "source": "رياضيات - مقسم — ص 85 (س104)",
+      "provider": "رياضيات مقسم"
+    },
+    {
+      "id": "u3-q067",
+      "lesson": "3-1",
+      "lessonTitle": "المتطابقات المثلثية",
+      "text": "تبسيط العبارة $\\tan^2\\theta\\cos\\theta + \\cot\\theta\\sin\\theta$ هو:",
+      "latex": "\\tan^2\\theta\\cos\\theta + \\cot\\theta\\sin\\theta",
+      "options": [
+        "$\\sec\\theta$",
+        "$\\csc\\theta$",
+        "$\\sin\\theta$",
+        "$\\tan\\theta$"
+      ],
+      "correctIndex": 0,
+      "source": "رياضيات - مقسم — ص 86 (س112)",
+      "provider": "رياضيات مقسم"
+    },
+    {
+      "id": "u3-q068",
+      "lesson": "3-1",
+      "lessonTitle": "المتطابقات المثلثية",
+      "text": "تبسيط العبارة $\\frac{\\cot\\theta \\cdot \\tan\\theta}{\\sin\\theta \\cdot \\sec\\theta}$ هو:",
+      "latex": "\\frac{\\cot\\theta \\cdot \\tan\\theta}{\\sin\\theta \\cdot \\sec\\theta}",
+      "options": [
+        "$\\cot\\theta$",
+        "$\\csc\\theta$",
+        "$\\sin\\theta$",
+        "$\\tan\\theta$"
+      ],
+      "correctIndex": 0,
+      "source": "رياضيات - مقسم — ص 86 (س114)",
+      "provider": "رياضيات مقسم"
+    }
+  ]
+}

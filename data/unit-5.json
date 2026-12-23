@@ -1,0 +1,1110 @@
+{
+  "unitId": "unit-5",
+  "unitNumber": 5,
+  "unitTitle": "المتجهات",
+  "grade": "ثالث ثانوي — المنهج السعودي فقط",
+  "generatedAt": "2026-12-23T11:58:06.059+03:00",
+  "totalQuestions": 67,
+  "testSize": 50,
+  "completedTestsCount": 1,
+  "remainderCount": 17,
+  "excludedGraphDependentNote": "تم استبعاد الأسئلة المعتمدة على رسوم بيانية أو أشكال هندسية غير مرفقة، كما تم استبعاد أسئلة الإحداثيات القطبية (الوحدة السادسة) وأسئلة أولى وثاني ثانوي، وإزالة جميع التكرارات بين المصادر.",
+  "stats": {
+    "byProvider": {
+      "يلو": 4,
+      "غشام": 26,
+      "الحوت": 3,
+      "ناصر عبد الكريم": 34
+    },
+    "byLesson": {
+      "5-1": 11,
+      "5-2": 17,
+      "5-3": 14,
+      "5-4": 13,
+      "5-5": 12
+    }
+  },
+  "tests": [
+    {
+      "testId": "u5-test-1",
+      "title": "الاختبار الأول",
+      "questionCount": 50,
+      "questions": [
+        {
+          "id": "u5-q001",
+          "lesson": "5-5",
+          "lessonTitle": "الضرب الداخلي والضرب الاتجاهي للمتجهات في الفضاء",
+          "text": "إذا كان $\\mathbf{u} = \\langle b, -2, 1 \\rangle$ و $\\mathbf{v} = \\langle -2, -1, 4 \\rangle$، فما قيمة $b$ التي تجعل المتجهين متعامدين؟",
+          "latex": "\\mathbf{u} = \\langle b, -2, 1 \\rangle, \\; \\mathbf{v} = \\langle -2, -1, 4 \\rangle",
+          "options": [
+            "$-5$",
+            "$-3$",
+            "$3$",
+            "$6$"
+          ],
+          "correctIndex": 2,
+          "source": "تسريبات يلو فـ 1 كاملة 26 - رياضيات — ص 6 (س18)",
+          "provider": "يلو"
+        },
+        {
+          "id": "u5-q002",
+          "lesson": "5-4",
+          "lessonTitle": "المتجهات في الفضاء الثلاثي الأبعاد",
+          "text": "أوجد طول المتجه $\\overrightarrow{AB}$ إذا كانت نقطة بدايته $(2, 1, 0)$ ونقطة نهايته $(0, 3, 1)$:",
+          "latex": "|\\overrightarrow{AB}|, \\; A(2, 1, 0), \\; B(0, 3, 1)",
+          "options": [
+            "$3$",
+            "$4$",
+            "$5$",
+            "$62$"
+          ],
+          "correctIndex": 0,
+          "source": "تسريبات يلو فـ 1 كاملة 26 - رياضيات — ص 13 (س47)",
+          "provider": "يلو"
+        },
+        {
+          "id": "u5-q003",
+          "lesson": "5-1",
+          "lessonTitle": "مقدمة في المتجهات",
+          "text": "إذا كان $\\mathbf{a}$ و $\\mathbf{b}$ متعامدان، وكان $|\\mathbf{a}| = 8$ و $|\\mathbf{b}| = 4$؛ فإن محصلتهما تساوي:",
+          "latex": "|\\mathbf{a}| = 8, \\; |\\mathbf{b}| = 4, \\; \\mathbf{a} \\perp \\mathbf{b}",
+          "options": [
+            "$4$",
+            "$8$",
+            "$4\\sqrt{5}$",
+            "$8\\sqrt{5}$"
+          ],
+          "correctIndex": 2,
+          "source": "تسريبات يلو فـ 1 كاملة 26 - رياضيات — ص 49 (س202)",
+          "provider": "يلو"
+        },
+        {
+          "id": "u5-q004",
+          "lesson": "5-2",
+          "lessonTitle": "المتجهات في المستوى الإحداثي",
+          "text": "إذا كان لدينا المتجهين $\\mathbf{A} = \\langle 3, 4 \\rangle$ و $\\mathbf{B} = \\langle 2, -1 \\rangle$؛ فأوجد $3\\mathbf{A} - \\mathbf{B}$:",
+          "latex": "\\mathbf{A} = \\langle 3, 4 \\rangle, \\; \\mathbf{B} = \\langle 2, -1 \\rangle, \\; 3\\mathbf{A} - \\mathbf{B}",
+          "options": [
+            "$\\langle 7, 13 \\rangle$",
+            "$\\langle 1, 5 \\rangle$",
+            "$\\langle 11, 13 \\rangle$",
+            "$\\langle 7, 3 \\rangle$"
+          ],
+          "correctIndex": 0,
+          "source": "تسريبات يلو فـ 1 كاملة 26 - رياضيات — ص 52 (س213)",
+          "provider": "يلو"
+        },
+        {
+          "id": "u5-q005",
+          "lesson": "5-3",
+          "lessonTitle": "الضرب الداخلي",
+          "text": "ما قياس الزاوية بين المتجهين $\\langle 3, 3 \\rangle$ و $\\langle 0, 2 \\rangle$؟",
+          "latex": "\\langle 3, 3 \\rangle, \\; \\langle 0, 2 \\rangle",
+          "options": [
+            "$30^\\circ$",
+            "$45^\\circ$",
+            "$120^\\circ$",
+            "$135^\\circ$"
+          ],
+          "correctIndex": 1,
+          "source": "تدريبات أ.غشام الفترة الأولى رياضيات — ص 9 (س63)",
+          "provider": "غشام"
+        },
+        {
+          "id": "u5-q006",
+          "lesson": "5-3",
+          "lessonTitle": "الضرب الداخلي",
+          "text": "المتجه العمودي على المتجه $\\langle 4, -1 \\rangle$ هو:",
+          "latex": "\\langle 4, -1 \\rangle",
+          "options": [
+            "$\\langle -1, 4 \\rangle$",
+            "$\\langle 8, 2 \\rangle$",
+            "$\\langle 2, 8 \\rangle$",
+            "$\\langle 1, -4 \\rangle$"
+          ],
+          "correctIndex": 2,
+          "source": "تدريبات أ.غشام الفترة الأولى رياضيات — ص 9 (س65)",
+          "provider": "غشام"
+        },
+        {
+          "id": "u5-q007",
+          "lesson": "5-3",
+          "lessonTitle": "الضرب الداخلي",
+          "text": "إذا تم ضرب متجهان داخلياً وكان حاصل الضرب يساوي صفر فإن الزاوية بينهما:",
+          "latex": "\\mathbf{u} \\cdot \\mathbf{v} = 0",
+          "options": [
+            "منفرجة",
+            "قائمة",
+            "مستقيمة",
+            "حادة"
+          ],
+          "correctIndex": 1,
+          "source": "تدريبات أ.غشام الفترة الأولى رياضيات — ص 12 (س97)",
+          "provider": "غشام"
+        },
+        {
+          "id": "u5-q008",
+          "lesson": "5-4",
+          "lessonTitle": "المتجهات في الفضاء الثلاثي الأبعاد",
+          "text": "إذا كان $\\mathbf{v} = \\langle \\sqrt{2}, 4, \\sqrt{3} \\rangle$ فإن $|\\mathbf{v}|$ يساوي:",
+          "latex": "\\mathbf{v} = \\langle \\sqrt{2}, 4, \\sqrt{3} \\rangle",
+          "options": [
+            "$\\sqrt{17}$",
+            "$\\sqrt{19}$",
+            "$\\sqrt{21}$",
+            "$\\sqrt{29}$"
+          ],
+          "correctIndex": 2,
+          "source": "تدريبات أ.غشام الفترة الأولى رياضيات — ص 13 (س113)",
+          "provider": "غشام"
+        },
+        {
+          "id": "u5-q009",
+          "lesson": "5-3",
+          "lessonTitle": "الضرب الداخلي",
+          "text": "أوجد الزاوية بين المتجهين $\\langle \\sqrt{3}, 1 \\rangle$ و $4\\mathbf{j}$:",
+          "latex": "\\langle \\sqrt{3}, 1 \\rangle, \\; 4\\mathbf{j}",
+          "options": [
+            "$240^\\circ$",
+            "$120^\\circ$",
+            "$60^\\circ$",
+            "$30^\\circ$"
+          ],
+          "correctIndex": 2,
+          "source": "تدريبات أ.غشام الفترة الأولى رياضيات — ص 18 (س161)",
+          "provider": "غشام"
+        },
+        {
+          "id": "u5-q010",
+          "lesson": "5-3",
+          "lessonTitle": "الضرب الداخلي",
+          "text": "أوجد الزاوية بين المتجهين $\\mathbf{u} = \\langle 1, \\sqrt{3} \\rangle$ و $\\mathbf{v} = \\langle 0, 4 \\rangle$:",
+          "latex": "\\mathbf{u} = \\langle 1, \\sqrt{3} \\rangle, \\; \\mathbf{v} = \\langle 0, 4 \\rangle",
+          "options": [
+            "$30^\\circ$",
+            "$120^\\circ$",
+            "$60^\\circ$",
+            "$150^\\circ$"
+          ],
+          "correctIndex": 0,
+          "source": "تدريبات أ.غشام الفترة الأولى رياضيات — ص 18 (س167)",
+          "provider": "غشام"
+        },
+        {
+          "id": "u5-q011",
+          "lesson": "5-1",
+          "lessonTitle": "مقدمة في المتجهات",
+          "text": "يدفع علي عربة قص العشب بقوة مقدارها $450\\text{ N}$ وبزاوية $60^\\circ$ مع سطح الأرض، ما مقدار المركبة الأفقية؟",
+          "latex": "F = 450\\text{ N}, \\; \\theta = 60^\\circ",
+          "options": [
+            "$450\\sqrt{3}\\text{ N}$",
+            "$225\\sqrt{3}\\text{ N}$",
+            "$225\\text{ N}$",
+            "$250\\text{ N}$"
+          ],
+          "correctIndex": 2,
+          "source": "تدريبات أ.غشام الفترة الأولى رياضيات — ص 22 (س211)",
+          "provider": "غشام"
+        },
+        {
+          "id": "u5-q012",
+          "lesson": "5-1",
+          "lessonTitle": "مقدمة في المتجهات",
+          "text": "$A, B, C$ ثلاث نقاط في المستوى، فإن $\\overrightarrow{AB} + \\overrightarrow{BC}$ يساوي:",
+          "latex": "\\overrightarrow{AB} + \\overrightarrow{BC}",
+          "options": [
+            "$AB$",
+            "$\\overrightarrow{AB}$",
+            "$AC$",
+            "$\\overrightarrow{AC}$"
+          ],
+          "correctIndex": 3,
+          "source": "تأسيس وتجميع أ.غشام رياضيات 2023 — ص 303 (س1)",
+          "provider": "غشام"
+        },
+        {
+          "id": "u5-q013",
+          "lesson": "5-2",
+          "lessonTitle": "المتجهات في المستوى الإحداثي",
+          "text": "ما الصورة الإحداثية لمتجه طوله $6$ وزاوية اتجاهه مع الأفقي $150^\\circ$؟",
+          "latex": "|\\mathbf{v}| = 6, \\; \\theta = 150^\\circ",
+          "options": [
+            "$\\langle -3\\sqrt{3}, 3 \\rangle$",
+            "$\\langle 3, -3\\sqrt{3} \\rangle$",
+            "$\\langle 3, 3\\sqrt{3} \\rangle$",
+            "$\\langle 3\\sqrt{3}, -3 \\rangle$"
+          ],
+          "correctIndex": 0,
+          "source": "تأسيس وتجميع أ.غشام رياضيات 2023 — ص 303 (س2)",
+          "provider": "غشام"
+        },
+        {
+          "id": "u5-q014",
+          "lesson": "5-3",
+          "lessonTitle": "الضرب الداخلي",
+          "text": "إذا كانت $\\mathbf{u} = \\langle -1, 4 \\rangle$ و $\\mathbf{v} = \\langle 1, 3 \\rangle$، فأوجد $\\mathbf{u} \\cdot \\mathbf{v}$:",
+          "latex": "\\mathbf{u} = \\langle -1, 4 \\rangle, \\; \\mathbf{v} = \\langle 1, 3 \\rangle",
+          "options": [
+            "$11$",
+            "$-11$",
+            "$1$",
+            "$-1$"
+          ],
+          "correctIndex": 0,
+          "source": "تأسيس وتجميع أ.غشام رياضيات 2023 — ص 303 (س3)",
+          "provider": "غشام"
+        },
+        {
+          "id": "u5-q015",
+          "lesson": "5-2",
+          "lessonTitle": "المتجهات في المستوى الإحداثي",
+          "text": "إذا كان المتجهين $\\mathbf{A} = \\langle 5, -3 \\rangle$ و $\\mathbf{B} = \\langle 1, 4 \\rangle$ فإن $2\\mathbf{A} - \\mathbf{B}$ يساوي:",
+          "latex": "\\mathbf{A} = \\langle 5, -3 \\rangle, \\; \\mathbf{B} = \\langle 1, 4 \\rangle, \\; 2\\mathbf{A} - \\mathbf{B}",
+          "options": [
+            "$\\langle 9, -10 \\rangle$",
+            "$\\langle 4, -7 \\rangle$",
+            "$\\langle 6, 1 \\rangle$",
+            "$\\langle -3, 11 \\rangle$"
+          ],
+          "correctIndex": 0,
+          "source": "تأسيس وتجميع أ.غشام رياضيات 2023 — ص 303 (س4)",
+          "provider": "غشام"
+        },
+        {
+          "id": "u5-q016",
+          "lesson": "5-5",
+          "lessonTitle": "الضرب الداخلي والضرب الاتجاهي للمتجهات في الفضاء",
+          "text": "إذا كان $\\mathbf{u} = \\langle -2, -1, 3 \\rangle$ و $\\mathbf{v} = \\langle b, -3, 1 \\rangle$، فما قيمة $b$ التي تجعل المتجهين $\\mathbf{u}, \\mathbf{v}$ متعامدين؟",
+          "latex": "\\mathbf{u} = \\langle -2, -1, 3 \\rangle, \\; \\mathbf{v} = \\langle b, -3, 1 \\rangle",
+          "options": [
+            "$-6$",
+            "$-3$",
+            "$3$",
+            "$6$"
+          ],
+          "correctIndex": 2,
+          "source": "تأسيس وتجميع أ.غشام رياضيات 2023 — ص 303 (س6)",
+          "provider": "غشام"
+        },
+        {
+          "id": "u5-q017",
+          "lesson": "5-1",
+          "lessonTitle": "مقدمة في المتجهات",
+          "text": "أي الكميات الآتية كمية متجهة؟",
+          "latex": "",
+          "options": [
+            "سيارة تسير بسرعة $30\\text{ km/h}$",
+            "دفع عربة بقوة مقدارها $70\\text{ N}$",
+            "سقوط حجر رأسياً لأسفل بسرعة $9\\text{ m/s}$",
+            "سباح قطع مسافة قدرها $800\\text{ m}$"
+          ],
+          "correctIndex": 2,
+          "source": "تأسيس وتجميع أ.غشام رياضيات 2023 — ص 303 (س8)",
+          "provider": "غشام"
+        },
+        {
+          "id": "u5-q018",
+          "lesson": "5-5",
+          "lessonTitle": "الضرب الداخلي والضرب الاتجاهي للمتجهات في الفضاء",
+          "text": "إذا كان $\\mathbf{u} = \\langle 1, -2, 0 \\rangle$ و $\\mathbf{v} = \\langle 2, 0, -1 \\rangle$ متجهين فإن $\\mathbf{u} \\times \\mathbf{v}$ يساوي:",
+          "latex": "\\mathbf{u} = \\langle 1, -2, 0 \\rangle, \\; \\mathbf{v} = \\langle 2, 0, -1 \\rangle",
+          "options": [
+            "$2\\mathbf{i} + \\mathbf{j} + 4\\mathbf{k}$",
+            "$-2\\mathbf{i} + \\mathbf{j} - 4\\mathbf{k}$",
+            "$2\\mathbf{i} - \\mathbf{j} + 4\\mathbf{k}$",
+            "$-2\\mathbf{i} - \\mathbf{j} - 4\\mathbf{k}$"
+          ],
+          "correctIndex": 0,
+          "source": "تأسيس وتجميع أ.غشام رياضيات 2023 — ص 303 (س9)",
+          "provider": "غشام"
+        },
+        {
+          "id": "u5-q019",
+          "lesson": "5-3",
+          "lessonTitle": "الضرب الداخلي",
+          "text": "إذا كان $\\mathbf{u} = \\langle -3, 6 \\rangle$ و $\\mathbf{v} = \\langle 2, -5 \\rangle$ و $\\mathbf{w} = \\langle 8, 4 \\rangle$ و $\\mathbf{c} = \\langle -2, 7 \\rangle$ فإن المتجهين المتعامدين هما:",
+          "latex": "\\mathbf{u} = \\langle -3, 6 \\rangle, \\; \\mathbf{v} = \\langle 2, -5 \\rangle, \\; \\mathbf{w} = \\langle 8, 4 \\rangle, \\; \\mathbf{c} = \\langle -2, 7 \\rangle",
+          "options": [
+            "$\\mathbf{v}, \\mathbf{w}$",
+            "$\\mathbf{u}, \\mathbf{v}$",
+            "$\\mathbf{u}, \\mathbf{w}$",
+            "$\\mathbf{c}, \\mathbf{w}$"
+          ],
+          "correctIndex": 2,
+          "source": "تأسيس وتجميع أ.غشام رياضيات 2023 — ص 303 (س10)",
+          "provider": "غشام"
+        },
+        {
+          "id": "u5-q020",
+          "lesson": "5-3",
+          "lessonTitle": "الضرب الداخلي",
+          "text": "ناتج ضرب متجهين عموديين غير صفريين يساوي:",
+          "latex": "\\mathbf{u} \\cdot \\mathbf{v}, \\; \\mathbf{u} \\perp \\mathbf{v}",
+          "options": [
+            "$1$",
+            "$2$",
+            "$-1$",
+            "$0$"
+          ],
+          "correctIndex": 3,
+          "source": "تأسيس وتجميع أ.غشام رياضيات 2023 — ص 303 (س11)",
+          "provider": "غشام"
+        },
+        {
+          "id": "u5-q021",
+          "lesson": "5-3",
+          "lessonTitle": "الضرب الداخلي",
+          "text": "إذا كانت $O(0, 0)$ و $A(7, 3)$ و $B(3, 4)$ فأوجد $\\overrightarrow{OA} \\cdot \\overrightarrow{BA}$:",
+          "latex": "\\overrightarrow{OA} \\cdot \\overrightarrow{BA}",
+          "options": [
+            "$28$",
+            "$5$",
+            "$25$",
+            "$0$"
+          ],
+          "correctIndex": 2,
+          "source": "تأسيس وتجميع أ.غشام رياضيات 2023 — ص 304 (س14)",
+          "provider": "غشام"
+        },
+        {
+          "id": "u5-q022",
+          "lesson": "5-1",
+          "lessonTitle": "مقدمة في المتجهات",
+          "text": "المتجهان $8xy$ و $5xy$ متوازيان ومتعاكسان، محصلتهما هي:",
+          "latex": "8xy, \\; 5xy",
+          "options": [
+            "$13xy$",
+            "$3xy$",
+            "$5xy$",
+            "$8xy$"
+          ],
+          "correctIndex": 1,
+          "source": "تأسيس وتجميع أ.غشام رياضيات 2023 — ص 304 (س16)",
+          "provider": "غشام"
+        },
+        {
+          "id": "u5-q023",
+          "lesson": "5-3",
+          "lessonTitle": "الضرب الداخلي",
+          "text": "إذا كان $\\mathbf{y} = \\langle 1, 3 \\rangle$ و $\\mathbf{w} = \\langle -1, 2 \\rangle$، فما ناتج $\\mathbf{y} \\cdot \\mathbf{w}$؟",
+          "latex": "\\mathbf{y} = \\langle 1, 3 \\rangle, \\; \\mathbf{w} = \\langle -1, 2 \\rangle",
+          "options": [
+            "$1$",
+            "$5$",
+            "$3$",
+            "$15$"
+          ],
+          "correctIndex": 1,
+          "source": "تأسيس وتجميع أ.غشام رياضيات 2023 — ص 305 (س22)",
+          "provider": "غشام"
+        },
+        {
+          "id": "u5-q024",
+          "lesson": "5-3",
+          "lessonTitle": "الضرب الداخلي",
+          "text": "إذا كان المتجهان $\\mathbf{u} = \\langle 1, -2 \\rangle$ و $\\mathbf{v} = \\langle 3, k \\rangle$ متعامدين فما قيمة $k$؟",
+          "latex": "\\mathbf{u} = \\langle 1, -2 \\rangle, \\; \\mathbf{v} = \\langle 3, k \\rangle",
+          "options": [
+            "$-2$",
+            "$\\frac{3}{2}$",
+            "$-\\frac{3}{2}$",
+            "$2$"
+          ],
+          "correctIndex": 1,
+          "source": "تأسيس وتجميع أ.غشام رياضيات 2023 — ص 305 (س24)",
+          "provider": "غشام"
+        },
+        {
+          "id": "u5-q025",
+          "lesson": "5-3",
+          "lessonTitle": "الضرب الداخلي",
+          "text": "إذا كان $\\mathbf{y} = \\langle 1, 3 \\rangle$ و $\\mathbf{w} = \\langle -1, 2 \\rangle$ فما ناتج $\\mathbf{y} \\cdot 3\\mathbf{w}$؟",
+          "latex": "\\mathbf{y} \\cdot 3\\mathbf{w}",
+          "options": [
+            "$1$",
+            "$3$",
+            "$5$",
+            "$15$"
+          ],
+          "correctIndex": 3,
+          "source": "تأسيس وتجميع أ.غشام رياضيات 2023 — ص 305 (س27)",
+          "provider": "غشام"
+        },
+        {
+          "id": "u5-q026",
+          "lesson": "5-2",
+          "lessonTitle": "المتجهات في المستوى الإحداثي",
+          "text": "ما الصورة الإحداثية لـ $\\overrightarrow{AB}$ حيث $A(5, 3)$ و $B(6, 9)$؟",
+          "latex": "\\overrightarrow{AB}, \\; A(5, 3), \\; B(6, 9)",
+          "options": [
+            "$\\langle 1, 6 \\rangle$",
+            "$\\langle 6, 1 \\rangle$",
+            "$\\langle 11, 12 \\rangle$",
+            "$\\langle 12, 11 \\rangle$"
+          ],
+          "correctIndex": 0,
+          "source": "تأسيس وتجميع أ.غشام رياضيات 2023 — ص 305 (س28)",
+          "provider": "غشام"
+        },
+        {
+          "id": "u5-q027",
+          "lesson": "5-3",
+          "lessonTitle": "الضرب الداخلي",
+          "text": "ما قياس الزاوية بين المتجهين $\\langle -9, 0 \\rangle$ و $\\langle -1, -1 \\rangle$؟",
+          "latex": "\\langle -9, 0 \\rangle, \\; \\langle -1, -1 \\rangle",
+          "options": [
+            "$0^\\circ$",
+            "$45^\\circ$",
+            "$90^\\circ$",
+            "$135^\\circ$"
+          ],
+          "correctIndex": 1,
+          "source": "تأسيس وتجميع أ.غشام رياضيات 2023 — ص 306 (س29)",
+          "provider": "غشام"
+        },
+        {
+          "id": "u5-q028",
+          "lesson": "5-4",
+          "lessonTitle": "المتجهات في الفضاء الثلاثي الأبعاد",
+          "text": "إذا كان $A(-5, 0, 2)$ و $B(3, 6, 2)$، فإن متجه الوحدة الذي له اتجاه $\\overrightarrow{AB}$ هو:",
+          "latex": "A(-5, 0, 2), \\; B(3, 6, 2)",
+          "options": [
+            "$\\langle -1, 3, 2 \\rangle$",
+            "$\\langle -\\frac{4}{5}, -\\frac{3}{5}, 0 \\rangle$",
+            "$\\langle 2, \\frac{3}{2}, 0 \\rangle$",
+            "$\\langle \\frac{4}{5}, \\frac{3}{5}, 0 \\rangle$"
+          ],
+          "correctIndex": 3,
+          "source": "تأسيس وتجميع أ.غشام رياضيات 2023 — ص 306 (س37)",
+          "provider": "غشام"
+        },
+        {
+          "id": "u5-q029",
+          "lesson": "5-5",
+          "lessonTitle": "الضرب الداخلي والضرب الاتجاهي للمتجهات في الفضاء",
+          "text": "ما حاصل الضرب الاتجاهي $\\mathbf{u} \\times \\mathbf{v}$ للمتجهين $\\mathbf{u} = \\langle 2, 1, -2 \\rangle$ و $\\mathbf{v} = \\langle -2, 5, 3 \\rangle$؟",
+          "latex": "\\mathbf{u} = \\langle 2, 1, -2 \\rangle, \\; \\mathbf{v} = \\langle -2, 5, 3 \\rangle",
+          "options": [
+            "$\\langle -4, 5, -6 \\rangle$",
+            "$\\langle 13, 2, 12 \\rangle$",
+            "$\\langle 13, -2, 12 \\rangle$",
+            "$\\langle -7, -2, 5 \\rangle$"
+          ],
+          "correctIndex": 2,
+          "source": "تأسيس وتجميع أ.غشام رياضيات 2023 — ص 307 (س38)",
+          "provider": "غشام"
+        },
+        {
+          "id": "u5-q030",
+          "lesson": "5-5",
+          "lessonTitle": "الضرب الداخلي والضرب الاتجاهي للمتجهات في الفضاء",
+          "text": "ما حاصل الضرب الاتجاهي $\\mathbf{u} \\times \\mathbf{v}$ للمتجهين $\\mathbf{u} = \\langle 1, -1, 0 \\rangle$ و $\\mathbf{v} = \\langle 0, 2, 1 \\rangle$؟",
+          "latex": "\\mathbf{u} = \\langle 1, -1, 0 \\rangle, \\; \\mathbf{v} = \\langle 0, 2, 1 \\rangle",
+          "options": [
+            "$\\langle -1, -1, 2 \\rangle$",
+            "$\\langle -1, 1, 2 \\rangle$",
+            "$\\langle 1, 1, -2 \\rangle$",
+            "$\\langle -1, -1, -2 \\rangle$"
+          ],
+          "correctIndex": 0,
+          "source": "تأسيس وتجميع أ.غشام رياضيات 2023 — ص 307 (س39)",
+          "provider": "غشام"
+        },
+        {
+          "id": "u5-q031",
+          "lesson": "5-2",
+          "lessonTitle": "المتجهات في المستوى الإحداثي",
+          "text": "إذا كانت الصورة الإحداثية للمتجه $\\overrightarrow{AB} = \\langle 7, 4 \\rangle$ وكانت $A(d, 1)$ و $B(4, 5)$ فإن $d$ تساوي:",
+          "latex": "\\overrightarrow{AB} = \\langle 7, 4 \\rangle, \\; A(d, 1), \\; B(4, 5)",
+          "options": [
+            "$-3$",
+            "$0$",
+            "$7$",
+            "$3$"
+          ],
+          "correctIndex": 0,
+          "source": "تجميع الحوت - رياضيات (الأولى 2023م) — ص 12",
+          "provider": "الحوت"
+        },
+        {
+          "id": "u5-q032",
+          "lesson": "5-2",
+          "lessonTitle": "المتجهات في المستوى الإحداثي",
+          "text": "متجه الوحدة الذي له نفس اتجاه $\\langle \\sqrt{2}, \\sqrt{2} \\rangle$ هو:",
+          "latex": "\\mathbf{v} = \\langle \\sqrt{2}, \\sqrt{2} \\rangle",
+          "options": [
+            "$\\langle \\frac{\\sqrt{2}}{2}, \\frac{\\sqrt{2}}{2} \\rangle$",
+            "$\\langle \\frac{1}{2}, \\frac{1}{2} \\rangle$",
+            "$\\langle -\\frac{1}{2}, -\\frac{1}{2} \\rangle$",
+            "$\\langle -1, -1 \\rangle$"
+          ],
+          "correctIndex": 0,
+          "source": "تجميع الحوت - رياضيات (الأولى 2023م) — ص 19",
+          "provider": "الحوت"
+        },
+        {
+          "id": "u5-q033",
+          "lesson": "5-2",
+          "lessonTitle": "المتجهات في المستوى الإحداثي",
+          "text": "المتجه $\\overrightarrow{AB}$ حيث $A(-2, 7)$ و $B(6, 3)$ يُكتب بدلالة متجهي الوحدة على صورة:",
+          "latex": "A(-2, 7), \\; B(6, 3)",
+          "options": [
+            "$8\\mathbf{i} - 4\\mathbf{j}$",
+            "$-8 + 4\\mathbf{j}$",
+            "$4\\mathbf{i} - 4\\mathbf{j}$",
+            "$-4\\mathbf{i} + 4\\mathbf{j}$"
+          ],
+          "correctIndex": 0,
+          "source": "تجميع الحوت - رياضيات (الأولى 2023م) — ص 26",
+          "provider": "الحوت"
+        },
+        {
+          "id": "u5-q034",
+          "lesson": "5-1",
+          "lessonTitle": "مقدمة في المتجهات",
+          "text": "أي الكميات التالية كمية متجهة؟",
+          "latex": "",
+          "options": [
+            "الزمن",
+            "المسافة",
+            "الإزاحة",
+            "الكتلة"
+          ],
+          "correctIndex": 2,
+          "source": "كتاب ناصر 2021 علمي — ص 150 (س01)",
+          "provider": "ناصر عبد الكريم"
+        },
+        {
+          "id": "u5-q035",
+          "lesson": "5-1",
+          "lessonTitle": "مقدمة في المتجهات",
+          "text": "إذا كان اتجاه متجه $120^\\circ$ فإن زاوية اتجاهه الربعي:",
+          "latex": "\\theta = 120^\\circ",
+          "options": [
+            "$\\text{N } 30^\\circ \\text{ W}$",
+            "$\\text{N } 30^\\circ \\text{ E}$",
+            "$\\text{N } 60^\\circ \\text{ W}$",
+            "$\\text{N } 60^\\circ \\text{ E}$"
+          ],
+          "correctIndex": 0,
+          "source": "كتاب ناصر 2021 علمي — ص 150 (س04)",
+          "provider": "ناصر عبد الكريم"
+        },
+        {
+          "id": "u5-q036",
+          "lesson": "5-1",
+          "lessonTitle": "مقدمة في المتجهات",
+          "text": "إذا كان اتجاه متجه $180^\\circ$ فإن قياس زاوية اتجاهه الحقيقي:",
+          "latex": "\\theta = 180^\\circ",
+          "options": [
+            "$90^\\circ$",
+            "$180^\\circ$",
+            "$270^\\circ$",
+            "$300^\\circ$"
+          ],
+          "correctIndex": 2,
+          "source": "كتاب ناصر 2021 علمي — ص 150 (س05)",
+          "provider": "ناصر عبد الكريم"
+        },
+        {
+          "id": "u5-q037",
+          "lesson": "5-1",
+          "lessonTitle": "مقدمة في المتجهات",
+          "text": "إذا كان قياس زاوية الاتجاه الحقيقي لمتجه $155^\\circ$ فإن اتجاهه الربعي:",
+          "latex": "155^\\circ",
+          "options": [
+            "$\\text{N } 55^\\circ \\text{ E}$",
+            "$\\text{S } 25^\\circ \\text{ E}$",
+            "$\\text{W } 55^\\circ \\text{ S}$",
+            "$\\text{N } 35^\\circ \\text{ E}$"
+          ],
+          "correctIndex": 1,
+          "source": "كتاب ناصر 2021 علمي — ص 150 (س06)",
+          "provider": "ناصر عبد الكريم"
+        },
+        {
+          "id": "u5-q038",
+          "lesson": "5-1",
+          "lessonTitle": "مقدمة في المتجهات",
+          "text": "لاعب يركل كرة قدم من سطح الأرض بسرعة مقدارها $40\\text{ ft/s}$، وبزاوية $30^\\circ$ مع الأرض، ما مقدار المركبة الرأسية؟",
+          "latex": "v = 40\\text{ ft/s}, \\; \\theta = 30^\\circ",
+          "options": [
+            "$20\\text{ ft/s}$",
+            "$20\\sqrt{3}\\text{ ft/s}$",
+            "$40\\text{ ft/s}$",
+            "$40\\sqrt{3}\\text{ ft/s}$"
+          ],
+          "correctIndex": 0,
+          "source": "كتاب ناصر 2021 علمي — ص 151 (س09)",
+          "provider": "ناصر عبد الكريم"
+        },
+        {
+          "id": "u5-q039",
+          "lesson": "5-1",
+          "lessonTitle": "مقدمة في المتجهات",
+          "text": "تسير باخرة بزاوية قيمتها $60^\\circ$ مع الأفقي وبسرعة $100\\text{ km/h}$، ما مقدار المركبة الأفقية لسرعة الباخرة؟",
+          "latex": "v = 100\\text{ km/h}, \\; \\theta = 60^\\circ",
+          "options": [
+            "$50\\text{ km/h}$",
+            "$50\\sqrt{3}\\text{ km/h}$",
+            "$200\\text{ km/h}$",
+            "$200\\sqrt{3}\\text{ km/h}$"
+          ],
+          "correctIndex": 0,
+          "source": "كتاب ناصر 2021 علمي — ص 151 (س10)",
+          "provider": "ناصر عبد الكريم"
+        },
+        {
+          "id": "u5-q040",
+          "lesson": "5-2",
+          "lessonTitle": "المتجهات في المستوى الإحداثي",
+          "text": "ما الصورة الإحداثية لـ $\\overrightarrow{AB}$، حيث $A(5, 3)$ و $B(6, -9)$؟",
+          "latex": "A(5, 3), \\; B(6, -9)",
+          "options": [
+            "$\\langle 11, -6 \\rangle$",
+            "$\\langle 1, -12 \\rangle$",
+            "$\\langle -1, 12 \\rangle$",
+            "$\\langle 30, 27 \\rangle$"
+          ],
+          "correctIndex": 1,
+          "source": "كتاب ناصر 2021 علمي — ص 151 (س11)",
+          "provider": "ناصر عبد الكريم"
+        },
+        {
+          "id": "u5-q041",
+          "lesson": "5-2",
+          "lessonTitle": "المتجهات في المستوى الإحداثي",
+          "text": "أي المتجهات التالية طوله $6$ وحدات؟",
+          "latex": "|\\mathbf{v}| = 6",
+          "options": [
+            "$\\langle 2, 4 \\rangle$",
+            "$\\langle \\sqrt{5}, 1 \\rangle$",
+            "$\\langle 3\\sqrt{3}, 3 \\rangle$",
+            "$\\langle 2, \\sqrt{3} \\rangle$"
+          ],
+          "correctIndex": 2,
+          "source": "كتاب ناصر 2021 علمي — ص 151 (س12)",
+          "provider": "ناصر عبد الكريم"
+        },
+        {
+          "id": "u5-q042",
+          "lesson": "5-2",
+          "lessonTitle": "المتجهات في المستوى الإحداثي",
+          "text": "إذا كان $\\mathbf{u} = \\langle -1, 4 \\rangle$ و $\\mathbf{u} + \\mathbf{v} = \\langle 4, 5 \\rangle$ فإن $\\mathbf{v}$ يساوي:",
+          "latex": "\\mathbf{u} = \\langle -1, 4 \\rangle, \\; \\mathbf{u} + \\mathbf{v} = \\langle 4, 5 \\rangle",
+          "options": [
+            "$\\langle 3, 9 \\rangle$",
+            "$\\langle 5, 1 \\rangle$",
+            "$\\langle -5, -1 \\rangle$",
+            "$\\langle 3, 1 \\rangle$"
+          ],
+          "correctIndex": 1,
+          "source": "كتاب ناصر 2021 علمي — ص 151 (س13)",
+          "provider": "ناصر عبد الكريم"
+        },
+        {
+          "id": "u5-q043",
+          "lesson": "5-2",
+          "lessonTitle": "المتجهات في المستوى الإحداثي",
+          "text": "إذا كان $\\mathbf{u} = \\langle 6, 3 \\rangle$ و $\\mathbf{v} = \\langle 7, 3 \\rangle$ فإن $\\mathbf{u} - \\mathbf{v}$ يساوي:",
+          "latex": "\\mathbf{u} = \\langle 6, 3 \\rangle, \\; \\mathbf{v} = \\langle 7, 3 \\rangle",
+          "options": [
+            "$\\langle 1, 3 \\rangle$",
+            "$\\langle -1, 3 \\rangle$",
+            "$\\langle -1, 0 \\rangle$",
+            "$\\langle 3, 4 \\rangle$"
+          ],
+          "correctIndex": 2,
+          "source": "كتاب ناصر 2021 علمي — ص 151 (س14)",
+          "provider": "ناصر عبد الكريم"
+        },
+        {
+          "id": "u5-q044",
+          "lesson": "5-2",
+          "lessonTitle": "المتجهات في المستوى الإحداثي",
+          "text": "إذا كان $-\\frac{1}{2}\\mathbf{v} = \\langle -4, 12 \\rangle$ فإن $\\mathbf{v}$ يساوي:",
+          "latex": "-\\frac{1}{2}\\mathbf{v} = \\langle -4, 12 \\rangle",
+          "options": [
+            "$\\langle 2, -6 \\rangle$",
+            "$\\langle -2, 6 \\rangle$",
+            "$\\langle -8, 24 \\rangle$",
+            "$\\langle 8, -24 \\rangle$"
+          ],
+          "correctIndex": 3,
+          "source": "كتاب ناصر 2021 علمي — ص 151 (س15)",
+          "provider": "ناصر عبد الكريم"
+        },
+        {
+          "id": "u5-q045",
+          "lesson": "5-2",
+          "lessonTitle": "المتجهات في المستوى الإحداثي",
+          "text": "متجه الوحدة $\\mathbf{u}$ باتجاه المتجه $\\mathbf{v} = \\langle 3, -4 \\rangle$ يساوي:",
+          "latex": "\\mathbf{v} = \\langle 3, -4 \\rangle",
+          "options": [
+            "$\\langle -1, 0 \\rangle$",
+            "$\\langle 1, -1 \\rangle$",
+            "$\\langle -\\frac{3}{5}, \\frac{4}{5} \\rangle$",
+            "$\\langle \\frac{3}{5}, -\\frac{4}{5} \\rangle$"
+          ],
+          "correctIndex": 3,
+          "source": "كتاب ناصر 2021 علمي — ص 152 (س17)",
+          "provider": "ناصر عبد الكريم"
+        },
+        {
+          "id": "u5-q046",
+          "lesson": "5-2",
+          "lessonTitle": "المتجهات في المستوى الإحداثي",
+          "text": "المتجه $\\mathbf{v} = \\langle 2, 3 \\rangle$ بدلالة متجهي الوحدة القياسيين يساوي:",
+          "latex": "\\mathbf{v} = \\langle 2, 3 \\rangle",
+          "options": [
+            "$2\\mathbf{i} + 3\\mathbf{j}$",
+            "$2\\mathbf{i} - 3\\mathbf{j}$",
+            "$5\\mathbf{i} + \\mathbf{j}$",
+            "$\\mathbf{i} + 5\\mathbf{j}$"
+          ],
+          "correctIndex": 0,
+          "source": "كتاب ناصر 2021 علمي — ص 152 (س18)",
+          "provider": "ناصر عبد الكريم"
+        },
+        {
+          "id": "u5-q047",
+          "lesson": "5-2",
+          "lessonTitle": "المتجهات في المستوى الإحداثي",
+          "text": "المتجه $\\mathbf{v} = 5\\mathbf{i} - 2\\mathbf{j}$ بالصورة الإحداثية يساوي:",
+          "latex": "\\mathbf{v} = 5\\mathbf{i} - 2\\mathbf{j}",
+          "options": [
+            "$\\langle 5, 2 \\rangle$",
+            "$\\langle 2, 5 \\rangle$",
+            "$\\langle 5, -2 \\rangle$",
+            "$\\langle -2, 5 \\rangle$"
+          ],
+          "correctIndex": 2,
+          "source": "كتاب ناصر 2021 علمي — ص 152 (س19)",
+          "provider": "ناصر عبد الكريم"
+        },
+        {
+          "id": "u5-q048",
+          "lesson": "5-2",
+          "lessonTitle": "المتجهات في المستوى الإحداثي",
+          "text": "الصورة الإحداثية لمتجه $\\mathbf{v}$ طوله $14$ وزاوية اتجاهه مع الأفقي $210^\\circ$ هي:",
+          "latex": "|\\mathbf{v}| = 14, \\; \\theta = 210^\\circ",
+          "options": [
+            "$\\langle 7, 7\\sqrt{3} \\rangle$",
+            "$\\langle -7\\sqrt{3}, -7 \\rangle$",
+            "$\\langle -7\\sqrt{3}, 7 \\rangle$",
+            "$\\langle 14, 210 \\rangle$"
+          ],
+          "correctIndex": 1,
+          "source": "كتاب ناصر 2021 علمي — ص 152 (س20)",
+          "provider": "ناصر عبد الكريم"
+        },
+        {
+          "id": "u5-q049",
+          "lesson": "5-2",
+          "lessonTitle": "المتجهات في المستوى الإحداثي",
+          "text": "أي المتجهات التالية طوله $2\\sqrt{2}$ وزاوية اتجاهه $45^\\circ$؟",
+          "latex": "|\\mathbf{v}| = 2\\sqrt{2}, \\; \\theta = 45^\\circ",
+          "options": [
+            "$\\langle 2, -2 \\rangle$",
+            "$\\langle -2, 2 \\rangle$",
+            "$\\mathbf{i} + \\mathbf{j}$",
+            "$2\\mathbf{i} + 2\\mathbf{j}$"
+          ],
+          "correctIndex": 3,
+          "source": "كتاب ناصر 2021 علمي — ص 152 (س22)",
+          "provider": "ناصر عبد الكريم"
+        },
+        {
+          "id": "u5-q050",
+          "lesson": "5-3",
+          "lessonTitle": "الضرب الداخلي",
+          "text": "إذا كان $\\mathbf{u} = \\langle 3, -2 \\rangle$ و $\\mathbf{v} = \\langle 5, 7 \\rangle$ فإن $\\mathbf{u} \\cdot \\mathbf{v}$ يساوي:",
+          "latex": "\\mathbf{u} = \\langle 3, -2 \\rangle, \\; \\mathbf{v} = \\langle 5, 7 \\rangle",
+          "options": [
+            "$-14$",
+            "$-1$",
+            "$1$",
+            "$15$"
+          ],
+          "correctIndex": 2,
+          "source": "كتاب ناصر 2021 علمي — ص 152 (س23)",
+          "provider": "ناصر عبد الكريم"
+        }
+      ]
+    }
+  ],
+  "remainderQuestions": [
+    {
+      "id": "u5-q051",
+      "lesson": "5-4",
+      "lessonTitle": "المتجهات في الفضاء الثلاثي الأبعاد",
+      "text": "بعد عدة دقائق من إطلاق بالونين يحويان هواءً ساخناً في الهواء كانت إحداثيات البالونين هي $A(20, 25, 30)$ و $B(-30, 15, 10)$، أوجد المسافة بين البالونين في تلك اللحظة:",
+      "latex": "A(20, 25, 30), \\; B(-30, 15, 10)",
+      "options": [
+        "$10\\sqrt{30}$",
+        "$30\\sqrt{10}$",
+        "$300$",
+        "$3000$"
+      ],
+      "correctIndex": 0,
+      "source": "كتاب ناصر 2021 علمي — ص 153 (س28)",
+      "provider": "ناصر عبد الكريم"
+    },
+    {
+      "id": "u5-q052",
+      "lesson": "5-4",
+      "lessonTitle": "المتجهات في الفضاء الثلاثي الأبعاد",
+      "text": "مثلث رؤوسه النقاط $A(0, 3, 5)$ و $B(1, 0, 2)$ و $C(0, -3, 5)$، ما نوعه؟",
+      "latex": "A(0, 3, 5), \\; B(1, 0, 2), \\; C(0, -3, 5)",
+      "options": [
+        "قائم الزاوية",
+        "متطابق الضلعين",
+        "متطابق الأضلاع",
+        "مختلف الأضلاع"
+      ],
+      "correctIndex": 1,
+      "source": "كتاب ناصر 2021 علمي — ص 153 (س29)",
+      "provider": "ناصر عبد الكريم"
+    },
+    {
+      "id": "u5-q053",
+      "lesson": "5-4",
+      "lessonTitle": "المتجهات في الفضاء الثلاثي الأبعاد",
+      "text": "إذا كانت $(3, 0, 6)$ نقطة المنتصف بين النقطتين $A(2, 3, 4)$ و $B(4, -3, k)$ فإن $k$ تساوي:",
+      "latex": "M(3, 0, 6), \\; A(2, 3, 4), \\; B(4, -3, k)",
+      "options": [
+        "$2$",
+        "$6$",
+        "$8$",
+        "$12$"
+      ],
+      "correctIndex": 2,
+      "source": "كتاب ناصر 2021 علمي — ص 153 (س30)",
+      "provider": "ناصر عبد الكريم"
+    },
+    {
+      "id": "u5-q054",
+      "lesson": "5-4",
+      "lessonTitle": "المتجهات في الفضاء الثلاثي الأبعاد",
+      "text": "أي التالي يمثل المتجه $\\overrightarrow{AB}$ إذا كان $A(3, 4, -4)$ و $B(-5, 2, 1)$؟",
+      "latex": "A(3, 4, -4), \\; B(-5, 2, 1)",
+      "options": [
+        "$\\langle -8, -2, 5 \\rangle$",
+        "$\\langle 8, -2, 3 \\rangle$",
+        "$\\langle 8, 2, -3 \\rangle$",
+        "$\\langle -8, -2, -3 \\rangle$"
+      ],
+      "correctIndex": 0,
+      "source": "كتاب ناصر 2021 علمي — ص 153 (س31)",
+      "provider": "ناصر عبد الكريم"
+    },
+    {
+      "id": "u5-q055",
+      "lesson": "5-4",
+      "lessonTitle": "المتجهات في الفضاء الثلاثي الأبعاد",
+      "text": "طول المتجه $\\mathbf{w} = 5\\mathbf{i} + 3\\mathbf{j} - \\sqrt{2}\\mathbf{k}$ يساوي:",
+      "latex": "\\mathbf{w} = 5\\mathbf{i} + 3\\mathbf{j} - \\sqrt{2}\\mathbf{k}",
+      "options": [
+        "$8 - \\sqrt{2}$",
+        "$6$",
+        "$8 + \\sqrt{2}$",
+        "$4\\sqrt{2}$"
+      ],
+      "correctIndex": 1,
+      "source": "كتاب ناصر 2021 علمي — ص 153 (س32)",
+      "provider": "ناصر عبد الكريم"
+    },
+    {
+      "id": "u5-q056",
+      "lesson": "5-4",
+      "lessonTitle": "المتجهات في الفضاء الثلاثي الأبعاد",
+      "text": "متجه الوحدة في اتجاه المتجه $\\mathbf{v} = \\langle 2, -3, 6 \\rangle$ يساوي:",
+      "latex": "\\mathbf{v} = \\langle 2, -3, 6 \\rangle",
+      "options": [
+        "$\\langle 1, 1, 1 \\rangle$",
+        "$\\langle \\frac{2\\sqrt{31}}{31}, -\\frac{3\\sqrt{31}}{31}, \\frac{6\\sqrt{31}}{31} \\rangle$",
+        "$\\langle \\frac{2}{7}, -\\frac{3}{7}, \\frac{6}{7} \\rangle$",
+        "$\\langle \\frac{1}{2}, -\\frac{1}{3}, \\frac{1}{6} \\rangle$"
+      ],
+      "correctIndex": 2,
+      "source": "كتاب ناصر 2021 علمي — ص 153 (س33)",
+      "provider": "ناصر عبد الكريم"
+    },
+    {
+      "id": "u5-q057",
+      "lesson": "5-4",
+      "lessonTitle": "المتجهات في الفضاء الثلاثي الأبعاد",
+      "text": "إذا كان $\\mathbf{a} = \\langle 0, 5, 3 \\rangle$ و $\\mathbf{b} = \\langle 7, 0, 1 \\rangle$ فإن $\\mathbf{a} + \\mathbf{b}$ يساوي:",
+      "latex": "\\mathbf{a} = \\langle 0, 5, 3 \\rangle, \\; \\mathbf{b} = \\langle 7, 0, 1 \\rangle",
+      "options": [
+        "$\\langle 7, 5, 4 \\rangle$",
+        "$\\langle 4, 5, 7 \\rangle$",
+        "$\\langle 0, 5, 4 \\rangle$",
+        "$\\langle 11, 5, 1 \\rangle$"
+      ],
+      "correctIndex": 0,
+      "source": "كتاب ناصر 2021 علمي — ص 154 (س34)",
+      "provider": "ناصر عبد الكريم"
+    },
+    {
+      "id": "u5-q058",
+      "lesson": "5-4",
+      "lessonTitle": "المتجهات في الفضاء الثلاثي الأبعاد",
+      "text": "إذا كان $\\mathbf{u} = \\langle 8, 3, 5 \\rangle$ و $\\mathbf{v} = \\langle 7, 3, 2 \\rangle$ فإن $\\mathbf{u} - \\mathbf{v}$ يساوي:",
+      "latex": "\\mathbf{u} = \\langle 8, 3, 5 \\rangle, \\; \\mathbf{v} = \\langle 7, 3, 2 \\rangle",
+      "options": [
+        "$\\langle -1, 0, -3 \\rangle$",
+        "$\\langle 1, 0, 3 \\rangle$",
+        "$\\langle 2, 0, -6 \\rangle$",
+        "$\\langle 15, 6, 6 \\rangle$"
+      ],
+      "correctIndex": 1,
+      "source": "كتاب ناصر 2021 علمي — ص 154 (س35)",
+      "provider": "ناصر عبد الكريم"
+    },
+    {
+      "id": "u5-q059",
+      "lesson": "5-4",
+      "lessonTitle": "المتجهات في الفضاء الثلاثي الأبعاد",
+      "text": "إذا كان المتجه $\\mathbf{v} = \\langle 2, -1, 3 \\rangle$ فإن $-2\\mathbf{v}$ يساوي:",
+      "latex": "\\mathbf{v} = \\langle 2, -1, 3 \\rangle, \\; -2\\mathbf{v}",
+      "options": [
+        "$\\langle -6, 2, -4 \\rangle$",
+        "$\\langle 4, 2, -6 \\rangle$",
+        "$\\langle -4, 2, -6 \\rangle$",
+        "$\\langle -4, -1, 3 \\rangle$"
+      ],
+      "correctIndex": 2,
+      "source": "كتاب ناصر 2021 علمي — ص 154 (س36)",
+      "provider": "ناصر عبد الكريم"
+    },
+    {
+      "id": "u5-q060",
+      "lesson": "5-4",
+      "lessonTitle": "المتجهات في الفضاء الثلاثي الأبعاد",
+      "text": "إذا كان $\\mathbf{a} = \\langle 2, 4, -3 \\rangle$ و $\\mathbf{b} = \\langle -5, -7, 1 \\rangle$ فإن $2\\mathbf{a} - \\mathbf{b}$ يساوي:",
+      "latex": "\\mathbf{a} = \\langle 2, 4, -3 \\rangle, \\; \\mathbf{b} = \\langle -5, -7, 1 \\rangle, \\; 2\\mathbf{a} - \\mathbf{b}",
+      "options": [
+        "$\\langle -1, 1, 5 \\rangle$",
+        "$\\langle 4, 8, -6 \\rangle$",
+        "$\\langle 9, 15, -7 \\rangle$",
+        "$\\langle 9, 15, -5 \\rangle$"
+      ],
+      "correctIndex": 2,
+      "source": "كتاب ناصر 2021 علمي — ص 154 (س37)",
+      "provider": "ناصر عبد الكريم"
+    },
+    {
+      "id": "u5-q061",
+      "lesson": "5-5",
+      "lessonTitle": "الضرب الداخلي والضرب الاتجاهي للمتجهات في الفضاء",
+      "text": "إذا كان $\\mathbf{a} = \\langle 0, 5, 3 \\rangle$ و $\\mathbf{b} = \\langle 7, 0, 1 \\rangle$ فإن $\\mathbf{a} \\cdot \\mathbf{b}$ يساوي:",
+      "latex": "\\mathbf{a} = \\langle 0, 5, 3 \\rangle, \\; \\mathbf{b} = \\langle 7, 0, 1 \\rangle",
+      "options": [
+        "$3$",
+        "$12$",
+        "$21$",
+        "$35$"
+      ],
+      "correctIndex": 0,
+      "source": "كتاب ناصر 2021 علمي — ص 154 (س38)",
+      "provider": "ناصر عبد الكريم"
+    },
+    {
+      "id": "u5-q062",
+      "lesson": "5-5",
+      "lessonTitle": "الضرب الداخلي والضرب الاتجاهي للمتجهات في الفضاء",
+      "text": "أي التالي متجهان متعامدان؟",
+      "latex": "\\mathbf{a} \\cdot \\mathbf{b} = 0",
+      "options": [
+        "$\\langle 1, 0, 0 \\rangle, \\; \\langle 1, 2, 3 \\rangle$",
+        "$\\langle 1, -2, 3 \\rangle, \\; \\langle 2, -4, 6 \\rangle$",
+        "$\\langle 3, 4, 6 \\rangle, \\; \\langle 6, 4, 3 \\rangle$",
+        "$\\langle 3, -5, 4 \\rangle, \\; \\langle 6, 2, -2 \\rangle$"
+      ],
+      "correctIndex": 3,
+      "source": "كتاب ناصر 2021 علمي — ص 154 (س39)",
+      "provider": "ناصر عبد الكريم"
+    },
+    {
+      "id": "u5-q063",
+      "lesson": "5-5",
+      "lessonTitle": "الضرب الداخلي والضرب الاتجاهي للمتجهات في الفضاء",
+      "text": "قياس الزاوية بين المتجهين $\\mathbf{a} = \\langle \\sqrt{2}, 2, 0 \\rangle$ و $\\mathbf{b} = \\langle \\sqrt{3}, 0, 1 \\rangle$ يساوي:",
+      "latex": "\\mathbf{a} = \\langle \\sqrt{2}, 2, 0 \\rangle, \\; \\mathbf{b} = \\langle \\sqrt{3}, 0, 1 \\rangle",
+      "options": [
+        "$30^\\circ$",
+        "$45^\\circ$",
+        "$60^\\circ$",
+        "$90^\\circ$"
+      ],
+      "correctIndex": 2,
+      "source": "كتاب ناصر 2021 علمي — ص 154 (س41)",
+      "provider": "ناصر عبد الكريم"
+    },
+    {
+      "id": "u5-q064",
+      "lesson": "5-5",
+      "lessonTitle": "الضرب الداخلي والضرب الاتجاهي للمتجهات في الفضاء",
+      "text": "أي المتجهات التالية عمودي على المتجهين $\\mathbf{v} = 2\\mathbf{i} - \\mathbf{k}$ و $\\mathbf{w} = 4\\mathbf{i} + 3\\mathbf{j} - \\mathbf{k}$؟",
+      "latex": "\\mathbf{v} = 2\\mathbf{i} - \\mathbf{k}, \\; \\mathbf{w} = 4\\mathbf{i} + 3\\mathbf{j} - \\mathbf{k}",
+      "options": [
+        "$\\langle -3, 2, 6 \\rangle$",
+        "$\\langle -3, 6, -6 \\rangle$",
+        "$\\langle 3, -2, 6 \\rangle$",
+        "$\\langle -3, -6, 6 \\rangle$"
+      ],
+      "correctIndex": 2,
+      "source": "كتاب ناصر 2021 علمي — ص 155 (س44)",
+      "provider": "ناصر عبد الكريم"
+    },
+    {
+      "id": "u5-q065",
+      "lesson": "5-5",
+      "lessonTitle": "الضرب الداخلي والضرب الاتجاهي للمتجهات في الفضاء",
+      "text": "متوازي أضلاع فيه $\\mathbf{u} = 7\\mathbf{i} + 2\\mathbf{j} - 2\\mathbf{k}$ و $\\mathbf{v} = 4\\mathbf{i} + 3\\mathbf{j} - \\mathbf{k}$ ضلعان متجاوران، ما مساحته بالوحدات المربعة؟",
+      "latex": "\\mathbf{u} = 7\\mathbf{i} + 2\\mathbf{j} - 2\\mathbf{k}, \\; \\mathbf{v} = 4\\mathbf{i} + 3\\mathbf{j} - \\mathbf{k}",
+      "options": [
+        "$13$",
+        "$21$",
+        "$\\sqrt{186}$",
+        "$\\sqrt{458}$"
+      ],
+      "correctIndex": 2,
+      "source": "كتاب ناصر 2021 علمي — ص 155 (س45)",
+      "provider": "ناصر عبد الكريم"
+    },
+    {
+      "id": "u5-q066",
+      "lesson": "5-5",
+      "lessonTitle": "الضرب الداخلي والضرب الاتجاهي للمتجهات في الفضاء",
+      "text": "حجم متوازي السطوح الذي فيه $\\mathbf{u} = -6\\mathbf{i} - 2\\mathbf{j} + 3\\mathbf{k}$ و $\\mathbf{v} = 4\\mathbf{i} + 3\\mathbf{j} + \\mathbf{k}$ و $\\mathbf{t} = 2\\mathbf{j} - 5\\mathbf{k}$ أحرف متجاورة يساوي ........ وحدة مكعبة:",
+      "latex": "\\mathbf{u} = -6\\mathbf{i} - 2\\mathbf{j} + 3\\mathbf{k}, \\; \\mathbf{v} = 4\\mathbf{i} + 3\\mathbf{j} + \\mathbf{k}, \\; \\mathbf{t} = 2\\mathbf{j} - 5\\mathbf{k}",
+      "options": [
+        "$31$",
+        "$62$",
+        "$73$",
+        "$86$"
+      ],
+      "correctIndex": 3,
+      "source": "كتاب ناصر 2021 علمي — ص 155 (س46)",
+      "provider": "ناصر عبد الكريم"
+    },
+    {
+      "id": "u5-q067",
+      "lesson": "5-5",
+      "lessonTitle": "الضرب الداخلي والضرب الاتجاهي للمتجهات في الفضاء",
+      "text": "إذا كان حجم متوازي السطوح الذي فيه $\\mathbf{u} = \\langle c, -3, 1 \\rangle$ و $\\mathbf{v} = \\langle -2, -1, 4 \\rangle$ و $\\mathbf{w} = \\langle 1, 0, -2 \\rangle$ أحرف متجاورة تساوي $7$ وحدات مكعبة؛ فإن قيمة $c$ الموجبة تساوي:",
+      "latex": "\\mathbf{u} = \\langle c, -3, 1 \\rangle, \\; \\mathbf{v} = \\langle -2, -1, 4 \\rangle, \\; \\mathbf{w} = \\langle 1, 0, -2 \\rangle",
+      "options": [
+        "$1$",
+        "$2$",
+        "$3$",
+        "$4$"
+      ],
+      "correctIndex": 2,
+      "source": "كتاب ناصر 2021 علمي — ص 155 (س47)",
+      "provider": "ناصر عبد الكريم"
+    }
+  ]
+}
