@@ -1787,7 +1787,7 @@ button:focus-visible, a:focus-visible, [tabindex]:focus-visible {
 
 /* Scratchpad button row: in normal flow on mobile, overlay anchor on desktop/iPad */
 .scratch-fab-row { display: contents; }
-@media (max-width: 640px) {
+@media (max-width: 768px) {
   .scratch-fab-row {
     display: flex;
     justify-content: flex-start;
