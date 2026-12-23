@@ -589,6 +589,7 @@
     persistActiveQuiz();
     startTimer();
     render();
+    pushRoute();
   }
 
   function startMistakeQuiz(unitFilter) {
@@ -625,7 +626,9 @@
     appState.modal = null;
     appState.view = 'quiz';
     startTimer();
+    savePracticeQuiz();
     render();
+    pushRoute();
   }
 
   function getFolderQuizItems() {
@@ -671,7 +674,9 @@
     appState.modal = null;
     appState.view = 'quiz';
     startTimer();
+    savePracticeQuiz();
     render();
+    pushRoute();
   }
 
   function formatQuestionCount(n, grammaticalCase) {
@@ -686,9 +691,30 @@
     return M.toAr(n) + ' سؤالاً';
   }
 
+  const PRACTICE_KEY = 'tahsili_math_practice_quiz';
+  function savePracticeQuiz() {
+    try {
+      const q = appState.quiz;
+      if (q && (q.isMistakeQuiz || q.isPracticeQuiz)) sessionStorage.setItem(PRACTICE_KEY, JSON.stringify(q));
+    } catch (_) {}
+  }
+  function loadPracticeQuiz(kind) {
+    try {
+      const q = JSON.parse(sessionStorage.getItem(PRACTICE_KEY) || 'null');
+      if (!q || !Array.isArray(q.questions) || !q.questions.length) return null;
+      if (kind === 'mistakes' && !q.isMistakeQuiz) return null;
+      if (kind === 'saved' && !q.isPracticeQuiz) return null;
+      return q;
+    } catch (_) { return null; }
+  }
+  function clearPracticeQuiz() {
+    try { sessionStorage.removeItem(PRACTICE_KEY); } catch (_) {}
+  }
+
   function persistActiveQuiz() {
     const q = appState.quiz;
-    if (!q || q.isMistakeQuiz || q.isPracticeQuiz) return;
+    if (!q) return;
+    if (q.isMistakeQuiz || q.isPracticeQuiz) { savePracticeQuiz(); return; }
     STORE.upsertSession({
       testKey: q.testKey,
       unitNumber: q.unitNumber,
@@ -755,6 +781,8 @@
 
     if (!q.isMistakeQuiz && !q.isPracticeQuiz) {
       STORE.deleteSession(q.testKey);
+    } else {
+      clearPracticeQuiz();
     }
 
     const entry = STORE.addHistoryEntry({
@@ -779,7 +807,9 @@
     appState.quiz = null;
     appState.modal = null;
     appState.view = 'results';
+    saveLastResult();
     render();
+    pushRoute();
     triggerScoreRingAnimations();
   }
 
@@ -963,6 +993,11 @@
 
               <div class="q-stem">${M.renderMathText(item.text)}</div>
               <div class="choices-grid">${choicesHtml}</div>
+              <div class="scratch-fab-row">
+  <button type="button" class="scratch-fab" data-quiz-action="scratchpad" aria-label="سبورة الحل">
+              ${ic.pen(15)}<span>سبورة الحل</span>
+            </button>
+              </div>
             </div>
 
             <div class="q-footer desktop-q-footer">
@@ -974,9 +1009,6 @@
                 ? `<button type="button" class="btn btn-primary" data-quiz-action="next"><span>السؤال التالي</span>${ic.chevLeft(16)}</button>`
                 : `<button type="button" class="btn btn-primary" data-quiz-action="finish"><span>إنهاء وعرض النتيجة</span>${ic.check(15)}</button>`}
             </div>
-            <button type="button" class="scratch-fab" data-quiz-action="scratchpad" aria-label="سبورة الحل">
-              ${ic.pen(15)}<span>سبورة الحل</span>
-            </button>
           </section>
 
           <aside class="nav-panel sidebar-desktop">
@@ -1734,6 +1766,7 @@
       appState.modal = null;
       window.scrollTo({ top: 0, behavior: 'instant' });
       render();
+      pushRoute();
       return;
     }
 
@@ -1797,11 +1830,16 @@
       const act = btn.getAttribute('data-quiz-action');
       const q = appState.quiz;
       if (act === 'back') {
-        persistActiveQuiz();
-        stopTimer();
-        scratchpad.close();
-        appState.view = 'units';
-        render();
+        if (history.state && history.state.tmRoute && history.length > 1) {
+          history.back();
+        } else {
+          persistActiveQuiz();
+          stopTimer();
+          scratchpad.close();
+          appState.view = 'units';
+          render();
+          replaceRoute();
+        }
       } else if (act === 'pause') {
         q.isPaused = !q.isPaused;
         persistActiveQuiz();
@@ -1921,6 +1959,7 @@
     if (btn.hasAttribute('data-nb-switch')) {
       appState.notebookTab = btn.getAttribute('data-nb-switch');
       render();
+      pushRoute();
       return;
     }
 
@@ -2056,7 +2095,146 @@ document.addEventListener('change', (e) => {
   render();
 });
 
+
+  /* ===================== Hash Router (browser Back/Forward) ===================== */
+  const RESULT_KEY = 'tahsili_math_last_result';
+  let applyingRoute = false;
+
+  function currentRoute() {
+    if (appState.view === 'notebook') return '#/notebook/' + (appState.notebookTab || 'saved');
+    if (appState.view === 'quiz' && appState.quiz) {
+      const q = appState.quiz;
+      if (q.isMistakeQuiz) return '#/quiz/mistakes';
+      if (q.isPracticeQuiz) return '#/quiz/saved';
+      return '#/quiz/' + encodeURIComponent(q.testKey);
+    }
+    if (appState.view === 'results') return '#/result';
+    return '#/' + appState.view;
+  }
+
+  function hashUrl(route) {
+    return location.pathname + location.search + route;
+  }
+
+  function pushRoute() {
+    if (applyingRoute) return;
+    const route = currentRoute();
+    try {
+      if (location.hash !== route) history.pushState({ tmRoute: route }, '', hashUrl(route));
+      else history.replaceState({ tmRoute: route }, '', hashUrl(route));
+    } catch (_) {}
+  }
+
+  function replaceRoute() {
+    const route = currentRoute();
+    try { history.replaceState({ tmRoute: route }, '', hashUrl(route)); } catch (_) {}
+  }
+
+  function saveLastResult() {
+    try { if (appState.lastResult) sessionStorage.setItem(RESULT_KEY, JSON.stringify(appState.lastResult)); } catch (_) {}
+  }
+  function loadLastResult() {
+    try { return JSON.parse(sessionStorage.getItem(RESULT_KEY) || 'null'); } catch (_) { return null; }
+  }
+
+  function leaveQuizCleanup() {
+    if (appState.quiz) persistActiveQuiz();
+    stopTimer();
+    scratchpad.close();
+    appState.modal = null;
+  }
+
+  function restoreUnitQuiz(testKey) {
+    const found = getTestByKey(testKey);
+    if (!found) return false;
+    const { unitData, test } = found;
+    const s = STORE.getSession(testKey);
+    if (!s) return false;
+    appState.quiz = {
+      testKey: test.testKey,
+      unitNumber: unitData.meta.num,
+      unitTitle: unitData.meta.title,
+      testTitle: test.title,
+      questions: test.questions,
+      currentIndex: Math.min(s.currentIndex || 0, test.questions.length - 1),
+      answers: s.answers ? { ...s.answers } : {},
+      flags: s.flags ? { ...s.flags } : {},
+      eliminated: s.eliminated ? JSON.parse(JSON.stringify(s.eliminated)) : {},
+      elapsedSec: s.elapsedSec || 0,
+      autoAdvance: STORE.state.prefs.autoAdvance !== false,
+      isPaused: false,
+      eliminateMode: false,
+      isMistakeQuiz: false,
+    };
+    return true;
+  }
+
+  function applyRoute(rawHash) {
+    const hash = rawHash || '';
+    const parts = hash.replace(/^#\/?/, '').split('/').filter(Boolean).map((p) => { try { return decodeURIComponent(p); } catch (_) { return p; } });
+    const head = parts[0] || 'home';
+    applyingRoute = true;
+    try {
+      appState.modal = null;
+      if (head === 'quiz') {
+        const sub = parts[1] || '';
+        let ok = false;
+        if (sub === 'mistakes' || sub === 'saved') {
+          const kind = sub;
+          if (appState.quiz && ((kind === 'mistakes' && appState.quiz.isMistakeQuiz) || (kind === 'saved' && appState.quiz.isPracticeQuiz))) ok = true;
+          else {
+            const pq = loadPracticeQuiz(kind);
+            if (pq) { appState.quiz = { ...pq, isPaused: false, eliminateMode: false }; ok = true; }
+          }
+        } else if (sub) {
+          if (appState.quiz && appState.quiz.testKey === sub && !appState.quiz.isMistakeQuiz && !appState.quiz.isPracticeQuiz) ok = true;
+          else ok = restoreUnitQuiz(sub);
+        }
+        if (ok) {
+          if (appState.view === 'quiz') stopTimer();
+          appState.view = 'quiz';
+          scratchpad.close();
+          startTimer();
+        } else {
+          leaveQuizCleanup();
+          appState.quiz = null;
+          appState.view = 'units';
+          replaceRoute();
+        }
+      } else {
+        if (appState.view === 'quiz') leaveQuizCleanup();
+        else { scratchpad.close(); }
+        if (head === 'notebook') {
+          const tab = parts[1];
+          appState.notebookTab = ['saved', 'mistakes', 'history'].includes(tab) ? tab : 'saved';
+          appState.view = 'notebook';
+        } else if (head === 'result') {
+          if (!appState.lastResult) appState.lastResult = loadLastResult();
+          appState.view = appState.lastResult ? 'results' : 'units';
+          if (appState.view !== 'results') replaceRoute();
+        } else if (['home', 'units', 'resources'].includes(head)) {
+          appState.view = head;
+        } else {
+          appState.view = 'home';
+          replaceRoute();
+        }
+      }
+      window.scrollTo({ top: 0, behavior: 'instant' });
+      render();
+      if (appState.view === 'results') triggerScoreRingAnimations();
+    } finally {
+      applyingRoute = false;
+    }
+  }
+
+  window.addEventListener('popstate', () => {
+    applyRoute(location.hash);
+  });
+
   // Boot
   render();
-  loadAllData();
+  loadAllData().then(() => {
+    if (location.hash && location.hash !== '#' && location.hash !== '#/') applyRoute(location.hash);
+    replaceRoute();
+  });
 })();

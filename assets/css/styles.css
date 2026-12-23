@@ -1107,15 +1107,7 @@ svg { display: inline-block; vertical-align: middle; flex-shrink: 0; }
     gap: 10px;
     z-index: 35;
   }
-  .scratch-fab {
-    position: fixed;
-    left: auto;
-    right: 14px;
-    bottom: 72px;
-    height: 38px;
-    padding: 0 14px;
-    font-size: 12.5px;
-  }
+  /* mobile fab is in normal flow (see .scratch-fab-row rules) */
 
   /* Bottom Sheet Modal on Mobile */
   .overlay.mobile-sheet-overlay {
@@ -1695,11 +1687,7 @@ button:focus-visible, a:focus-visible, [tabindex]:focus-visible {
   }
   .drawer-grid { grid-template-columns: repeat(8, 1fr); gap: 5px; }
   .drawer-grid .q-tile { height: 31px; font-size: 11.5px; }
-  .scratch-fab {
-    left: auto;
-    right: 14px;
-    bottom: 72px;
-  }
+  /* mobile fab is in normal flow */
   .scratch-panel {
     left: 10px;
     right: 10px;
@@ -1795,4 +1783,22 @@ button:focus-visible, a:focus-visible, [tabindex]:focus-visible {
 }
 @media (max-width: 640px) {
   .notebook-split { grid-template-columns: minmax(0, 1fr); }
+}
+
+/* Scratchpad button row: in normal flow on mobile, overlay anchor on desktop/iPad */
+.scratch-fab-row { display: contents; }
+@media (max-width: 640px) {
+  .scratch-fab-row {
+    display: flex;
+    justify-content: flex-start;
+    margin-top: 14px;
+  }
+  .question-card .scratch-fab {
+    position: static;
+    inset: auto;
+    margin: 0;
+    height: 40px;
+    padding: 0 16px;
+    font-size: 13px;
+  }
 }
