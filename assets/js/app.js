@@ -144,11 +144,11 @@
       appState.unitsData[meta.num] = normalizeUnitPayload(meta, raw);
     });
 
-    const channelsPromise = safeFetchJson('./data/channels.json').then((d) => {
+    const channelsPromise = safeFetchJson('./data/channels.json?v=3').then((d) => {
       if (d && Array.isArray(d.verified)) appState.channels = d.verified;
     });
 
-    const sourcesPromise = safeFetchJson('./data/sources-manifest.json').then((d) => {
+    const sourcesPromise = safeFetchJson('./data/sources-manifest.json?v=3').then((d) => {
       if (d && Array.isArray(d.sources)) {
         appState.sources = d.sources.filter((s) => !s.excluded);
       }
