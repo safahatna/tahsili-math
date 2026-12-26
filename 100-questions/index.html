@@ -53,6 +53,17 @@ header.intro p{margin:0;font-size:16px;line-height:2}
 .unit-row .s{display:block;font-size:14px;color:var(--dim)}
 .chev{flex-shrink:0;color:var(--dim)}
 .sections{display:flex;flex-direction:column;gap:48px}
+.unit-head{margin-bottom:4px}
+.dropdown{border:1px solid var(--border);border-radius:var(--radius);background:var(--surface);overflow:hidden}
+.dropdown.test-dropdown{border-color:color-mix(in srgb,var(--amber) 50%,transparent);background:var(--amber-bg)}
+.dropdown-btn{display:flex;width:100%;align-items:center;gap:12px;padding:16px;text-align:start;font-size:18px;font-weight:700}
+.dropdown-btn .grow{flex:1;min-width:0}
+.dropdown-btn .sub{display:block;margin-top:2px;font-size:14px;font-weight:500;color:var(--dim)}
+.dropdown-btn .chev{transition:transform .2s}
+.dropdown-btn[aria-expanded="true"] .chev{transform:rotate(-90deg)}
+.dropdown-body{padding:0 16px 16px}
+.dropdown-body .q-list{margin-top:0}
+.dropdown-body .test-sec{border:none;background:transparent;padding:0}
 .unit-block{display:flex;flex-direction:column;gap:24px}
 section{scroll-margin-top:118px}
 .sec-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:8px}
@@ -206,7 +217,8 @@ var I = {
   clipboard: icon('<rect width="8" height="4" x="8" y="2" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="M9 12h6"/><path d="M9 16h6"/>', 22),
   bookCheck: icon('<path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/><path d="m9 9.5 2 2 4-4"/>', 32),
   chevL: icon('<path d="m15 18-6-6 6-6"/>', 18),
-  chevR: icon('<path d="m9 18 6-6-6-6"/>')
+  chevR: icon('<path d="m9 18 6-6-6-6"/>'),
+  chevDown: icon('<path d="m6 9 6 6 6-6"/>', 20)
 };
 
 /* ---------------- persistent state (localStorage) ---------------- */
@@ -294,6 +306,18 @@ function renderChrome(){
   });
 }
 
+/* ---------------- dropdown panels ---------------- */
+var openPanels = {}; // "unit-study" / "unit-test" -> bool (default closed)
+function dropdownHtml(unit, kind, title, sub, bodyHtml){
+  var key = unit.number + "-" + kind;
+  var open = openPanels[key] === true;
+  return '<div class="dropdown' + (kind === "test" ? ' test-dropdown' : '') + '">' +
+    '<button type="button" class="dropdown-btn" data-panel="' + key + '" aria-expanded="' + open + '">' +
+    '<span class="grow">' + title + '<span class="sub">' + sub + '</span></span>' +
+    '<span class="chev">' + I.chevDown + '</span></button>' +
+    (open ? '<div class="dropdown-body">' + bodyHtml + '</div>' : '') + '</div>';
+}
+
 /* ---------------- study sections ---------------- */
 var showAnswers = {}; // unitNumber -> bool (default true)
 function studySectionHtml(unit){
@@ -309,13 +333,14 @@ function studySectionHtml(unit){
     if (q.source) html += '<p class="source-line">المصدر: ' + esc(q.source) + '</p>';
     return html + '</article>';
   }).join("");
-  return '<section id="unit-' + unit.number + '">' +
-    '<div class="sec-head"><div>' +
-    '<p class="kicker">الوحدة ' + toAr(unit.number) + ' · ' + toAr(unit.questions.length) + ' سؤالًا مع الحل</p>' +
-    '<h2>' + esc(unit.title) + '</h2></div>' +
+  var body = '<div class="sec-head" style="margin-bottom:16px"><div></div>' +
     '<button type="button" class="toggle" data-toggle-answers="' + unit.number + '" aria-pressed="' + show + '">' +
     (show ? I.eyeOff + 'إخفاء الإجابات' : I.eye + 'إظهار الإجابات') + '</button></div>' +
-    '<div class="q-list">' + qs + '</div></section>';
+    '<div class="q-list">' + qs + '</div>';
+  return dropdownHtml(unit, "study",
+    'الأسئلة مع الحل',
+    toAr(unit.questions.length) + ' سؤالًا من اختبار الوحدة مع الإجابة الصحيحة',
+    body);
 }
 
 /* ---------------- test sections ---------------- */
@@ -326,7 +351,6 @@ function testSectionHtml(unit){
   var st = testState[unit.number];
   var stat = store.stats[unit.number];
   var html = '<section id="test-' + unit.number + '" class="test-sec">' +
-    '<div class="test-title">' + I.clipboard + '<h3>اختبار ' + esc(unit.title) + '</h3></div>' +
     '<p class="test-desc">نفس أسئلة الوحدة الـ' + toAr(unit.questions.length) +
     ' بترتيب مختلف. أخطاؤك تُحفظ في قسم «أخطائي» لمراجعتها.</p>';
 
@@ -411,10 +435,14 @@ function testSectionHtml(unit){
       '<button type="button" class="btn btn-outline" data-test-close="' + unit.number + '">إغلاق</button>' +
       '</div></div>';
   }
-  return html + '</section>';
+  return dropdownHtml(unit, "test",
+    'اختبار ' + esc(unit.title),
+    'نفس الأسئلة الـ' + toAr(unit.questions.length) + ' بترتيب مختلف',
+    html + '</section>');
 }
 
 function startTest(unitNumber){
+  openPanels[unitNumber + "-test"] = true;
   var unit = UNITS[unitNumber - 1];
   testState[unitNumber] = {
     kind: "running",
@@ -427,6 +455,7 @@ function startTest(unitNumber){
   scrollToId("test-" + unitNumber);
 }
 function finishTest(unitNumber){
+  openPanels[unitNumber + "-test"] = true;
   var st = testState[unitNumber];
   var score = 0, now = Date.now();
   st.items.forEach(function(it){
@@ -502,7 +531,10 @@ function mistakesSectionHtml(){
 /* ---------------- render + events ---------------- */
 function renderSections(){
   $("sections").innerHTML = UNITS.map(function(unit){
-    return '<div class="unit-block">' + studySectionHtml(unit) + testSectionHtml(unit) + '</div>';
+    return '<div class="unit-block" id="unit-' + unit.number + '">' +
+      '<div class="unit-head"><p class="kicker">الوحدة ' + toAr(unit.number) + '</p>' +
+      '<h2>' + esc(unit.title) + '</h2></div>' +
+      studySectionHtml(unit) + testSectionHtml(unit) + '</div>';
   }).join("") + mistakesSectionHtml();
   bindSectionEvents();
 }
@@ -515,6 +547,11 @@ function on(selector, fn){
 }
 function bindSectionEvents(){
   on("[data-scroll]", function(el){ scrollToId(el.getAttribute("data-scroll")); });
+  on("[data-panel]", function(el){
+    var key = el.getAttribute("data-panel");
+    openPanels[key] = openPanels[key] !== true;
+    renderSections();
+  });
   on("[data-toggle-answers]", function(el){
     var n = Number(el.getAttribute("data-toggle-answers"));
     showAnswers[n] = showAnswers[n] === false ? true : false;
